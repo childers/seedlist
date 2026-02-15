@@ -30,6 +30,26 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "AG6",
+    "category": "Asian Greens",
+    "variety": "Komatsuna",
+    "days_to_maturity": "45 Days",
+    "description": "Standard variety of komatsuna, often referred to as \"mustard spinach\", this tender green is commonly used in both salads & stir fry, small sample. Appx. 1/32+ tsp (40 seeds) per request",
+    "amount_per_request": "1/32+ tsp (40 seeds) per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "ALF1",
+    "category": "Alfalfa",
+    "variety": "Allstar, Organic, an improved variety that produces high yields & stands long. A great forage crop. Pre-inoculated with a certified organic inoculant to help in nitrogen production. Appx. 1/4tsp",
+    "days_to_maturity": "200+ seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "AM3",
     "category": "Amaranth",
     "variety": "Love-Lies-Bleeding",
@@ -47,6 +67,16 @@
     "description": "Nice white flowers before it goes to seed. Anise has been used as a remedy for upset stomach, cough & even breath freshener, appx. 1/16tsp or about 50 seeds per request",
     "amount_per_request": "1/16tsp or about 50 seeds per request",
     "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "ANH",
+    "category": "Anise Hyssop",
+    "variety": "Anise Hyssop",
+    "days_to_maturity": "N/A",
+    "description": "Self sowing perennial used by Native Americans as a cough medicine. Long blooming nectar filled flowers attract pollinators. Anise flavored leaves & flowers make great tea. Appx. 1/64tsp or about 50-100 tiny seeds per request",
+    "amount_per_request": "1/64tsp or about 50-100 tiny seeds per request",
+    "special_notes": "Perennial",
     "link": "https://www.freeheirloomseeds.org"
   },
   {
@@ -90,6 +120,36 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "ASH",
+    "category": "Ashwagandha",
+    "variety": "Organic Seed",
+    "days_to_maturity": "perennial in zone 10, annual in other areas",
+    "description": "root of this plant is said to be one of the best rejuvenators, Very Limited! appx. 10-20 small seeds per request",
+    "amount_per_request": "10-20 small seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "ASP1",
+    "category": "Asparagus",
+    "variety": "Mary Washington Asparagus",
+    "days_to_maturity": "N/A",
+    "description": "Long lived perennial, a single well cared for planting of this classic asparagus variety can last a lifetime. Zones 3-9, appx. 20 seeds per request",
+    "amount_per_request": "20 seeds per request",
+    "special_notes": "Perennial",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "ASP2",
+    "category": "Asparagus",
+    "variety": "UC 72 Asparagus",
+    "days_to_maturity": "N/A",
+    "description": "Long lived perennial, a single well cared for planting of asparagus can last a lifetime. UC 72 spears are generally a little larger than Mary Washington Zones 2-7, appx. 15-20 seeds per request",
+    "amount_per_request": "15-20 seeds per request",
+    "special_notes": "Perennial",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "BA2",
     "category": "Basil",
     "variety": "Aromatto Basil",
@@ -97,6 +157,16 @@
     "description": "Organic Seed, purple at maturity with some green under leaves, sports cute purple flowers that make a tasty & attractive garnish. Kind of a cinnamon basil fragrance on this sweet & rustic basil. Appx. 1/32tsp (50 seeds) per request",
     "amount_per_request": "1/32tsp (50 seeds) per request",
     "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "BA3",
+    "category": "Basil",
+    "variety": "Anise Basil",
+    "days_to_maturity": "N/A",
+    "description": "Originally from Persia, this versatile basil works for Italian dishes as well as Thai basil type dishes, slow to bolt, bright green, purple tinted plant is vigorous & bushy, Appx. 1/32tsp or about 50 seeds per request",
+    "amount_per_request": "1/32tsp or about 50 seeds per request",
+    "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
   {
@@ -116,6 +186,16 @@
     "days_to_maturity": "74 days",
     "description": "Gorgeous compact & uniform genovese type basil does well in containers. Large leafed & showy with a good \"nose\" making it great for producing large amounts of pesto. Appx. 1/32tsp (50 seeds) per request",
     "amount_per_request": "1/32tsp (50 seeds) per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "BA7",
+    "category": "Basil",
+    "variety": "Thai Basil, Organic Seed, Authentic Thai basil taste.  Appx. 1/16tsp",
+    "days_to_maturity": "100+ seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -360,12 +440,42 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "BERG",
+    "category": "Bergamot",
+    "variety": "Wild Bergamot",
+    "days_to_maturity": "perennial",
+    "description": "Lavender blooms with a spicy scent start the second year. Used traditionally by Native Americans to ease colds & bronchial issues. Appx. 1/64tsp (100 seeds) per request",
+    "amount_per_request": "1/64tsp (100 seeds) per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "BF",
+    "category": "Blanket Flower Gaillardia is readily self seeding perennial in zones 3",
+    "variety": "9. Yellow with red petals rimmed with yellow",
+    "days_to_maturity": "N/A",
+    "description": "an attractive & easy to care for flower. Appx. 1/4tsp or about 40 seeds per request",
+    "amount_per_request": "1/4tsp or about 40 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "BR1",
     "category": "Broccoli",
     "variety": "De Cicco",
     "days_to_maturity": "50-70 days",
     "description": "Well loved Italian Heirloom with great side shoot production, appx. 1/4tsp (80-120 seeds) per request.",
     "amount_per_request": "1/4tsp (80-120 seeds) per request.",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "BR2",
+    "category": "Broccoli",
+    "variety": "Waltham 29 Broccoli, developed in 1951, the standard open pollinated broccoli for a good fall head, no side shoot production. Appx. 1/4tsp",
+    "days_to_maturity": "80-120 seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -455,6 +565,16 @@
     "variety": "Des Vertus Savoy Cabbage",
     "days_to_maturity": "95 Days",
     "description": "French Heirloom from the 1800's features juicy, semi-sweet 4-6lb heads with moderate storage potential, VERY LIMITED!! about 20 seeds per request, any other cabbage variety will have more seed.",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CAB2",
+    "category": "Cabbage",
+    "variety": "Golden Acre Green Cabbage",
+    "days_to_maturity": "N/A",
+    "description": "Heirloom selection of the Copenhagen market type cabbage, classic look, 3-5 lbs.",
     "amount_per_request": "Standard",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
@@ -590,6 +710,16 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "CAR1",
+    "category": "Carrot",
+    "variety": "Kuroda Long, 8\" Cool Weather Carrots, tender & sweet Japanese stump rooted carrot, though this thrives in cooler temps it is widely adapted, but may benefit from a little shade in hotter climates, appx. 1/8-1/4tsp",
+    "days_to_maturity": "100-200+ seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "CAR2",
     "category": "Carrot",
     "variety": "Danvers",
@@ -654,8 +784,8 @@
     "category": "Carrot",
     "variety": "Yellowstone",
     "days_to_maturity": "72 Days",
-    "description": "Up to 8\" long, a yellow carrot that boasts a great crisp flavor & does well in a variety of soils, Limited Availability! appx. 20-30 seeds per request",
-    "amount_per_request": "20-30 seeds per request",
+    "description": "Up to 8\" long, a yellow carrot that boasts a great crisp flavor & does well in a variety of soils, Limited Availability! appx. 1/32tsp or about 40-60 seeds per request",
+    "amount_per_request": "1/32tsp or about 40-60 seeds per request",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -666,6 +796,16 @@
     "days_to_maturity": "72 Days",
     "description": "Small round Parisian Market type carrot, tasty 1.5 inch carrot \"nuggets\", Very Limited! appx. 1/32tsp or about 40-60 seeds per request",
     "amount_per_request": "1/32tsp or about 40-60 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CAR11",
+    "category": "Carrot",
+    "variety": "Shin Kuroda, 5\" Main Season Carrots, tender & sweet Japanese stump rooted carrot, appx. 1/8-1/4tsp",
+    "days_to_maturity": "100-200+ seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -750,6 +890,26 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "CAR22",
+    "category": "Carrot",
+    "variety": "Autumn King",
+    "days_to_maturity": "70-85 Days",
+    "description": "A very large carrot, up to 2.5\" wide & 12 inches long, sweet for it's size & with fairly good cold tolerance,  Appx. 1/8+ tsp (120-200 seeds) per request",
+    "amount_per_request": "1/8+ tsp (120-200 seeds) per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CAR23",
+    "category": "Carrot",
+    "variety": "Black Nebula",
+    "days_to_maturity": "65 Days",
+    "description": "6-8\" long carrot, finds it's origin in Northern Africa. Incredible dark purple carrot is nearly black to the core. Rich in vitamins & minerals, this carrot turns to candy when roasted. limited availability! appx. 1/16tsp or about 50 seeds per request",
+    "amount_per_request": "1/16tsp or about 50 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "CAR25",
     "category": "Carrot",
     "variety": "Royal Chantenay",
@@ -810,12 +970,62 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "CARA",
+    "category": "Caraway",
+    "variety": "(biennial) Also",
+    "days_to_maturity": "N/A",
+    "description": "known as \"Persian Cumin\" every part of this plant is edible. Appx. 1/8tsp or 50 seeds per request",
+    "amount_per_request": "1/8tsp or 50 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "CARD",
     "category": "Cardoon",
     "variety": "White Cardoon",
     "days_to_maturity": "65 days perennial zones 6-9",
     "description": "This is the wild precursor to the modern artichoke, may require 6 hours of direct sunlight to thrive. Grown as an annual in northern climates. appx. 20-25 seeds per request",
     "amount_per_request": "20-25 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CAT",
+    "category": "Catnip",
+    "variety": "Catnip Herb, Hardy Perennial, that will self sow once established. Aside from pleasing cats this herb has been used to calm stomach, induce sleep & for fever relief/ Appx. 1/64tsp",
+    "days_to_maturity": "50 seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CAU3",
+    "category": "Cauliflower",
+    "variety": "Snowball Y Improved, Standard open pollinated cauliflower is \"self blanching\". Appx. 1/16+tsp",
+    "days_to_maturity": "50 seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CAU5",
+    "category": "Cauliflower",
+    "variety": "Self blanche",
+    "days_to_maturity": "52 days",
+    "description": "an old fashioned, aptly named cauliflower is \"self blanching\", also known for it's great flavor. Appx. 1/8+tsp (50-80 seeds) per request",
+    "amount_per_request": "1/8+tsp (50-80 seeds) per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CAU6",
+    "category": "Cauliflower",
+    "variety": "Violetta Italia",
+    "days_to_maturity": "80-90 days",
+    "description": "At last! We have an open pollinated purple cauliflower. This is a classic example of why serious home seed savers are needed. Many, many seed companies do not offer even 1 single open pollinated cauliflower variety because they are targeting commercial farmers. Let's keep these good things around & grow a seed crop of this purple cauliflower in your community. This little gem produces light purple heads that turn green when fully cooked & as if that was not enough, this cauliflower may even throw you a little side shoot production after harvest! LIMITED! Appx. 1/32tsp (20-30 seeds) per request",
+    "amount_per_request": "1/32tsp (20-30 seeds) per request",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -834,8 +1044,8 @@
     "category": "Celery",
     "variety": "Utah 52-70",
     "days_to_maturity": "100 Days",
-    "description": "Very green celery grows taller than other op celery making it a good choice for gardeners with limited space, appx. 1/8tsp or about 200+ seeds per request",
-    "amount_per_request": "1/8tsp or about 200+ seeds per request",
+    "description": "Very green celery grows taller than other op celery making it a good choice for gardeners with limited space, appx. 1/8-1/16tsp or about 200-400+ seeds per request",
+    "amount_per_request": "1/8-1/16tsp or about 200-400+ seeds per request",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -890,6 +1100,26 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "CH1",
+    "category": "Chamomile",
+    "variety": "German Chamomile",
+    "days_to_maturity": "N/A",
+    "description": "abundant yields of small daisy like flowers often used as a tea for it's mild taste & relaxing properties, appx. 1/32tsp or about 100-200 small seeds per request",
+    "amount_per_request": "1/32tsp or about 100-200 small seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CH3",
+    "category": "Chamomile",
+    "variety": "Zloty Lan",
+    "days_to_maturity": "N/A",
+    "description": "A vigorous Chamomile from Poland, great for tea & traditional chamomile uses, appx. 1/64th tsp or about 100 tiny seeds per request",
+    "amount_per_request": "1/64th tsp or about 100 tiny seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "CHC2",
     "category": "Chinese Cabbage",
     "variety": "Tokyo Bekana",
@@ -940,12 +1170,52 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "CHE1",
+    "category": "Chervil",
+    "variety": "(60 days) These lacy leaves add a distinct flavor to cooked dishes & mesculun mix. Known by the Greeks as khaire-phyllon",
+    "days_to_maturity": "N/A",
+    "description": "or \"leaf of joy,\" sprigs were often given as a blessing to friends. Appx. 1/4tsp (100+ seeds) per request",
+    "amount_per_request": "1/4tsp (100+ seeds) per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CHE2",
+    "category": "Chervil",
+    "variety": "Fine Curled",
+    "days_to_maturity": "60 days",
+    "description": "Organic Seed, slow bolting variety also known as \"Fijne Krul\", mild licorice flavor & edible blossoms. Appx. 1/8tsp or about 50 seeds per request",
+    "amount_per_request": "1/8tsp or about 50 seeds per request",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CHE3",
+    "category": "Chervil",
+    "variety": "Vertissimo",
+    "days_to_maturity": "60 days",
+    "description": "Dark Green Brussels Winter Chervil, Slow bolting & vigorous variety, Appx. 1/8tsp or about 50 seeds per request",
+    "amount_per_request": "1/8tsp or about 50 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "CHI1",
     "category": "Chicory",
     "variety": "Broadleaf Forage Chicory",
     "days_to_maturity": "perennial",
     "description": "Drought tolerant forage chicory has a deep tap root that makes minerals available for animals, the leaves of which can be more nutritious than alfalfa. It's quaint blue flowers can commonly be seen growing along roadsides, this is also the chicory used who's root is roasted & used as a coffee sub, or with coffee, known as \"New Orleans Style Coffee\", appx. 1/16th tsp or about 100+ seeds per request",
     "amount_per_request": "1/16th tsp or about 100+ seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CHI3",
+    "category": "Chicory",
+    "variety": "Puntarelle Chicory",
+    "days_to_maturity": "N/A",
+    "description": "grown for sweet hollow stalks, texture like celery, are harvested when young and tender and sliced into spears, soaked in ice water, causing them to curl and become juicier. LIMITED! appx. 1/64+tsp or about 30-40 seeds per request",
+    "amount_per_request": "1/64+tsp or about 30-40 seeds per request",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -957,6 +1227,16 @@
     "description": "Medium leaf chive is uniform & vigorous, appx. 1/16tsp or about 60-100 seeds per request",
     "amount_per_request": "1/16tsp or about 60-100 seeds per request",
     "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CHV5",
+    "category": "Chives",
+    "variety": "Fine Leaf Chives",
+    "days_to_maturity": "N/A",
+    "description": "Organic Seed, perfect classic chives now available in certified organic seed. Appx. 1/16tsp or about 100-200 seeds per request",
+    "amount_per_request": "1/16tsp or about 100-200 seeds per request",
+    "special_notes": "Organic",
     "link": "https://www.freeheirloomseeds.org"
   },
   {
@@ -980,6 +1260,36 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "CLO1",
+    "category": "Clover",
+    "variety": "Mammoth Red Clover",
+    "days_to_maturity": "N/A",
+    "description": "Organic, Renowned medicinal tea, excellent crop cover & animal forage. Inoculated with organic compliant inoculant. 1/4 - 1/2 tsp per request",
+    "amount_per_request": "Standard",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CLO2",
+    "category": "Clover",
+    "variety": "Medium Red Clover",
+    "days_to_maturity": "N/A",
+    "description": "Organic, low growing clover tolerates many cuts, a fabulous cover crop/nitrogen fixer, 1/4 - 1/2 tsp per request",
+    "amount_per_request": "Standard",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CLO3",
+    "category": "Clover",
+    "variety": "Crimson Clover",
+    "days_to_maturity": "N/A",
+    "description": "large crimson blossoms adorn this classic nitrogen fixing cover crop, some of our seed stock may be treated with organic certified inoculant, 1/2 tsp per request",
+    "amount_per_request": "Standard",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "CLO4",
     "category": "Clover",
     "variety": "Sweet Clover",
@@ -987,6 +1297,36 @@
     "description": "A powerful farmers ally, with compaction prevention & erosion control, this nitrogen fixer grows tall, with small yellow flowers & adapts to many areas, some of our seed stock may be treated with organic compliant inoculant, 1/2 tsp per request",
     "amount_per_request": "Standard",
     "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CLO5",
+    "category": "Clover",
+    "variety": "White Dutch Clover",
+    "days_to_maturity": "N/A",
+    "description": "classic low growing white clover that has all the benefits for the soil you could ask for in a clover, 1/2 tsp per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CLO6",
+    "category": "Clover",
+    "variety": "Ladino",
+    "days_to_maturity": "N/A",
+    "description": "A very popular, shallow rooted, white clover with big flowers & leaves, some of our seed stock may be treated with organic compliant inoculant, appx. 1/4 tsp per request",
+    "amount_per_request": "1/4 tsp per request",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CO2",
+    "category": "Collards",
+    "variety": "Georgia Southern, Slow to bolt, huge dark green leaves are full & juicy which makes them enjoyable raw. Classic taste, appx. 1/4tsp",
+    "days_to_maturity": "100 seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
   {
@@ -1030,6 +1370,46 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "CR1",
+    "category": "Cress",
+    "variety": "Upland Cress",
+    "days_to_maturity": "N/A",
+    "description": "Specialty green similar to watercress but easier to grow, appx. 1/32+tsp or about 100+ seeds per request",
+    "amount_per_request": "1/32+tsp or about 100+ seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CR2",
+    "category": "Cress",
+    "variety": "Watercress",
+    "days_to_maturity": "N/A",
+    "description": "Organic, Standard variety nutritious gourmet green for fresh eating, appx. 1/32tsp or 100-200 seeds per request",
+    "amount_per_request": "1/32tsp or 100-200 seeds per request",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CR3",
+    "category": "Cress",
+    "variety": "Wrinkled Crinkled Crumpled Cress",
+    "days_to_maturity": "N/A",
+    "description": "a fluffy spicy addition to your salad mix also adding tang & an enjoyable sweetness, appx. 1/16tsp or about 100+ seeds per request",
+    "amount_per_request": "1/16tsp or about 100+ seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CR4",
+    "category": "Cress",
+    "variety": "Curled Cress",
+    "days_to_maturity": "N/A",
+    "description": "Organic Seed, aka \"Pepper Grass\" this spicy member of the mustard family is from Persia. Tender salad green also said to improve lung funtion, relieve coughs & aid digestion - appx. 1/32tsp or about 50+ seeds per request",
+    "amount_per_request": "1/32tsp or about 50+ seeds per request",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "CU2",
     "category": "Cucumber",
     "variety": "Lemon Cucumber",
@@ -1047,6 +1427,16 @@
     "description": "The standard in slicing cucumbers, appx. 20 seeds per request",
     "amount_per_request": "20 seeds per request",
     "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CU6",
+    "category": "Cucumber",
+    "variety": "Salt & Pepper Cucumber",
+    "days_to_maturity": "N/A",
+    "description": "Organic Seed, A prolific white pickling cucumber that is also delicious fresh off the vine. appx. 8-12 seeds per request",
+    "amount_per_request": "8-12 seeds per request",
+    "special_notes": "Organic",
     "link": "https://www.freeheirloomseeds.org"
   },
   {
@@ -1164,8 +1554,8 @@
     "category": "Cucumber",
     "variety": "Long Green Improved Slicer",
     "days_to_maturity": "60 Days",
-    "description": "this cucumber shows up in history around 1870 & is aptly named, great eating quality fresh up to 12\" & also useable for pickles if harvested early - appx. 10-15 seeds per request",
-    "amount_per_request": "10-15 seeds per request",
+    "description": "this cucumber shows up in history around 1870 & is aptly named, great eating quality fresh up to 12\" & also useable for pickles if harvested early - appx. 15-20 seeds per request",
+    "amount_per_request": "15-20 seeds per request",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -1196,6 +1586,16 @@
     "days_to_maturity": "65 Days",
     "description": "DM resistant vines produce large cucumbers of about 8\", with great fresh eating quality, appx. 20 seeds per request",
     "amount_per_request": "20 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CU29",
+    "category": "Cucumber",
+    "variety": "Chinese Snake",
+    "days_to_maturity": "75 Days",
+    "description": "Beautiful disease resistant, curved, Chinese style cucumbers up to 18\",  LIMITED AVAILABILITY! appx. 6 seeds per request",
+    "amount_per_request": "6 seeds per request",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -1240,6 +1640,16 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "CUMIN",
+    "category": "Cumin",
+    "variety": "(110 Days) The essential culinary spice used around the world",
+    "days_to_maturity": "N/A",
+    "description": "appx. 1/4 tsp or about 50+ seeds per request",
+    "amount_per_request": "1/4 tsp or about 50+ seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "DAI1",
     "category": "Daisy",
     "variety": "Shasta Daisy (Alaska)",
@@ -1250,12 +1660,122 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "DAI2",
+    "category": "Daisy",
+    "variety": "Gloriosa Daisy Rudbeckia",
+    "days_to_maturity": "N/A",
+    "description": "An improved version of the \"Black Eyed Susan\" which is native to North America. Much like a cross between a daisy & a sunflower, \"black eyes\" are surrounded by petals in various shades of yellow, orange & brown. Typically delivers flowers nonstop from July until frost, even on poor soils with minimal care, Appx. 1/32tsp or about 60-100 seeds per request",
+    "amount_per_request": "1/32tsp or about 60-100 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "DAI3",
+    "category": "Daisy",
+    "variety": "Black Eyed Susan - Rudbeckia, The Classic \"Black Eyed Susan\" which is native to North America. Much like a cross between a daisy & a sunflower, \"black eyes\" are surrounded by petals in various shades of yellow, orange & brown. Typically delivers flowers nonstop from July until frost, even on poor soils with minimal care. Appx. 1/32tsp",
+    "days_to_maturity": "100-200 seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "DAN1",
     "category": "Dandelion",
     "variety": "Italiko Red",
     "days_to_maturity": "56 days",
     "description": "Deep red stems contrast with green leaves making this an eye catching green, classic bitter dandelion flavor, though technically a chicory, Appx. 1/32tsp or around 50 seeds per request",
     "amount_per_request": "1/32tsp or around 50 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "DES",
+    "category": "Desmanthus Illinoensis",
+    "variety": "Aka, \"Bundle Flower\" or \"Prairie Mimosa\",",
+    "days_to_maturity": "perennial zones 4-9",
+    "description": "Birds favor this high protein seed, but the root bark contains gramine which is said to be toxic to some animals. This plant is of entheogenic significance as it's roots are used to prepare a plant concoction analogous to the shamanic South American brew ayahuasca.  appx. 1/32tsp or about 20+ seeds per request",
+    "amount_per_request": "1/32tsp or about 20+ seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "DIA4",
+    "category": "Dianthus",
+    "variety": "Dunetti Sweet William",
+    "days_to_maturity": "N/A",
+    "description": "Biennial Zones 4-9, Flower clusters are like crimson velvet, appx. 1/32tsp or about 40 seeds per request",
+    "amount_per_request": "1/32tsp or about 40 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "DIA5",
+    "category": "Dianthus",
+    "variety": "Albus Sweet William",
+    "days_to_maturity": "N/A",
+    "description": "Biennial Zones 4-9, All White flower clusters are indeed magical, appx. 1/32tsp or about 40 seeds per request",
+    "amount_per_request": "1/32tsp or about 40 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "DIA6",
+    "category": "Dianthus",
+    "variety": "Grenadin Carnation",
+    "days_to_maturity": "N/A",
+    "description": "Perennial to zone 4, Gorgeous double blooms in white, pinks, reds, bicolor & yellow, appx. 1/32tsp or about 40 seeds per request",
+    "amount_per_request": "1/32tsp or about 40 seeds per request",
+    "special_notes": "Perennial",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "DIA8",
+    "category": "Dianthus",
+    "variety": "Picotee Mix Carnation",
+    "days_to_maturity": "N/A",
+    "description": "Perennial to zone 4, Shades of candy canes, in bicolor stripes & speckles, appx. 1/32tsp or about 40 seeds per request",
+    "amount_per_request": "1/32tsp or about 40 seeds per request",
+    "special_notes": "Perennial",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "DIA9",
+    "category": "Dianthus",
+    "variety": "Chabaud Carnation",
+    "days_to_maturity": "N/A",
+    "description": "Perennial to zone 4, Wonderfully fragrant, full, ruffled flowers in all the classic carnation colors, white, yellow, pinks, reds & some bright purples, appx. 1/32tsp or about 40 seeds per request",
+    "amount_per_request": "1/32tsp or about 40 seeds per request",
+    "special_notes": "Perennial",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "DIA10",
+    "category": "Dianthus",
+    "variety": "Babydoll Mix Chinese Pinks",
+    "days_to_maturity": "N/A",
+    "description": "Perennial to zone 4, single blooms come in a range of classic dianthus colors & unique, interesting patterns, appx. 1/32tsp or about 40-60 seeds per request",
+    "amount_per_request": "1/32tsp or about 40-60 seeds per request",
+    "special_notes": "Perennial",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "DI1",
+    "category": "Dill",
+    "variety": "Mammoth Long Island",
+    "days_to_maturity": "68 days",
+    "description": "Long feathery sweet leaves & productive for dill seed, also good in containers. Appx. 1/4tsp (100+ seeds) per request",
+    "amount_per_request": "1/4tsp (100+ seeds) per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "DI6",
+    "category": "Dill",
+    "variety": "Bouquet, Organic Seed, sweet & ferny strain with good vigor. Perfect for growing leaf to dry. Appx. 1/8+tsp",
+    "days_to_maturity": "50+ seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -1334,8 +1854,8 @@
     "category": "Eggplant",
     "variety": "Purple Thai Round",
     "days_to_maturity": "55 Days",
-    "description": "Vigorous & prolific, along with well adapted to a variety of circumstances, this is a great choice for a round Asian type eggplant, appx. 20 seeds per request",
-    "amount_per_request": "20 seeds per request",
+    "description": "Vigorous & prolific, along with well adapted to a variety of circumstances, this is a great choice for a round Asian type eggplant, appx. 20-30 seeds per request",
+    "amount_per_request": "20-30 seeds per request",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -1390,6 +1910,16 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "EN1",
+    "category": "Endive",
+    "variety": "Full Heart Batavian Endive",
+    "days_to_maturity": "N/A",
+    "description": "also know as Escarole. Often cooked, but a good salad green. Heirloom Dated back to at least mid 1800's,  appx. 1/16tsp or about 50-70 seeds per request",
+    "amount_per_request": "1/16tsp or about 50-70 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "EN3",
     "category": "Endive",
     "variety": "Sugar Loaf Endive",
@@ -1406,6 +1936,116 @@
     "days_to_maturity": "55-115 Days",
     "description": "Classic cylindrical heads sprout white stems with very pale yellow/green tips. This Belgian endive can be cut  forced to produce \"chicons\" a rare gourmet treat",
     "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "FE2",
+    "category": "Fennel",
+    "variety": "Grosfruchtiger",
+    "days_to_maturity": "50-60 Days",
+    "description": "Nonbulbing fennel producing leaf with full flavor, appx. 1/8+tsp or about 30 seeds per request",
+    "amount_per_request": "1/8+tsp or about 30 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "FE3",
+    "category": "Fennel",
+    "variety": "Florence",
+    "days_to_maturity": "80-100 Days",
+    "description": "This classic heirloom bulbing fennel is also known by the name \"finocchio\" - appx. 1/8+tsp or about 50 seeds per request",
+    "amount_per_request": "1/8+tsp or about 50 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "FE5",
+    "category": "Fennel",
+    "variety": "Sweet Fennel",
+    "days_to_maturity": "90 Days",
+    "description": "A delicious & well adapted bulbing fennel - appx. 1/8tsp or about 40-60 seeds per request",
+    "amount_per_request": "1/8tsp or about 40-60 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "FENU",
+    "category": "Fenugreek",
+    "variety": "(30+ days for leaves",
+    "days_to_maturity": "N/A",
+    "description": "90+ days for seed) Organic Seed, The classic herb is used in culinary, medicine & for an aromatic. Appx. 1/4 tsp or about 100-120 seeds per request",
+    "amount_per_request": "1/4 tsp or about 100-120 seeds per request",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "FMN2",
+    "category": "Forget",
+    "variety": "Me-Not   Short lived perennial that readily self seeds. Dainty blue flowers on a short stem. Not to be confused with Firmament Chinese Forget Me Not, blossoms are lighter & holds some other botanical differences. Appx. 1/64tsp",
+    "days_to_maturity": "50-100 seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "GY1",
+    "category": "Gypsophila (baby's breath)",
+    "variety": "Covent Garden",
+    "days_to_maturity": "90 Days",
+    "description": "Classic white baby's breath flowers give great body to any bouquet. Heat tolerant & compact with 1/2\" blooms. Appx. 1/32tsp (40 seeds) per request",
+    "amount_per_request": "1/32tsp (40 seeds) per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "KA2",
+    "category": "Kale",
+    "variety": "Red Russian",
+    "days_to_maturity": "N/A",
+    "description": "Organic Seed, Super hardy, tender sweet kale good from sprouts up to full size, appx. 1/8tsp or about 100 seeds per request",
+    "amount_per_request": "1/8tsp or about 100 seeds per request",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "KA3",
+    "category": "Kale",
+    "variety": "Nero Di Tuscana Lacinato",
+    "days_to_maturity": "N/A",
+    "description": "Organic Seed, the original Italian heirloom lacinato or dinosaur kale, appx. 1/8tsp or about 100 seeds per request",
+    "amount_per_request": "1/8tsp or about 100 seeds per request",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "KA4",
+    "category": "Kale",
+    "variety": "Black Magic, an improved dinosaur variety with broader leaves. Appx. 1/8 tsp",
+    "days_to_maturity": "50-100 seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "KA5",
+    "category": "Kale",
+    "variety": "Dwarf Siberian",
+    "days_to_maturity": "50 days",
+    "description": "Cold hardy kale with the classic curled kale look, sporting bright green nutritious leaves. Appx. 1/4tsp (100-150 seeds) per request",
+    "amount_per_request": "1/4tsp (100-150 seeds) per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "KA6",
+    "category": "Kale",
+    "variety": "Ethiopian",
+    "days_to_maturity": "50-60 days",
+    "description": "Brassica Carinata, sometimes called Ethiopian Mustard, this kale is sort of halfway between a mustard & a kale, with very mild tasting leaves. Appx. 1/8+tsp or about 40-50 seeds per request",
+    "amount_per_request": "1/8+tsp or about 40-50 seeds per request",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -1440,6 +2080,16 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "KO1",
+    "category": "Kohlrabi",
+    "variety": "White Vienna Kohlrabi",
+    "days_to_maturity": "N/A",
+    "description": "early dwarf Heirloom Kohlrabi from Central Europe dating prior to 1860,  appx. 1/8+tsp or about 60-80 seeds per request",
+    "amount_per_request": "1/8+tsp or about 60-80 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "KO2",
     "category": "Kohlrabi",
     "variety": "Purple Vienna Kohlrabi",
@@ -1460,6 +2110,26 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "LA1",
+    "category": "Lavender",
+    "variety": "Common English Lavender",
+    "days_to_maturity": "N/A",
+    "description": "Perennial with good hardiness & of course a favorite of pollinators, Appx. 1/32tsp or about 50-100 seeds per request",
+    "amount_per_request": "1/32tsp or about 50-100 seeds per request",
+    "special_notes": "Perennial",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "LB",
+    "category": "Lemon Balm",
+    "variety": "(70 Days/perennial) Lemon scented leaves are great for tea",
+    "days_to_maturity": "N/A",
+    "description": "salads & aromatherapy. Loved by pollinators, easy to grow, mulch in areas that freeze. Appx. 1/64 tsp or about 50 to more than 100 seeds per request",
+    "amount_per_request": "1/64 tsp or about 50 to more than 100 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "LE1",
     "category": "Lettuce",
     "variety": "Black Seeded Simpson",
@@ -1470,13 +2140,43 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
-    "code": "LE5",
+    "code": "LE2",
     "category": "Lettuce",
-    "variety": "Les Oreilles du Diable",
+    "variety": "Bronze Mignonette",
+    "days_to_maturity": "46 Days",
+    "description": "A lovely butterhead type lettuce is bright green with reddish \"bronze\" tint on the tips of it's leaves. Warmth tolerant variety is popular with southern growers. Appx. 1/8tsp (100-200 seeds) per request",
+    "amount_per_request": "1/8tsp (100-200 seeds) per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "LE3",
+    "category": "Lettuce",
+    "variety": "Buttercrunch",
     "days_to_maturity": "50 Days",
-    "description": "Organic Seed, Don't be fooled! \"Devil's Ears\" lettuce is a real angel!! Almost never bolts on us & holds it's sweet taste. Top pick for lettuce! sorry, limited supply, appx. 1/32tsp or about 60 seeds per request",
-    "amount_per_request": "1/32tsp or about 60 seeds per request",
+    "description": "A well loved butterhead that enjoys a wide following. The name doesn't hurt;) but this lettuce is delectable. Slow to bolt, classic green butterhead. Appx. 1/8tsp (100-200 seeds) per request",
+    "amount_per_request": "1/8tsp (100-200 seeds) per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "LE4",
+    "category": "Lettuce",
+    "variety": "Flashy Trout Back",
+    "days_to_maturity": "27/55 Days",
+    "description": "Organic Seed, Romaine style lettuce with green leave that have red to maroon spots, Appx. 1/16tsp or about 100 seeds per request",
+    "amount_per_request": "1/16tsp or about 100 seeds per request",
     "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "LE6",
+    "category": "Lettuce",
+    "variety": "Lollo Rossa, very cold hardy, gourmet \"lofty\" appearance & one of the sweeter Lollo Rosso Lettuces. Appx. 1/8tsp",
+    "days_to_maturity": "100-200 seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
   {
@@ -1496,6 +2196,26 @@
     "days_to_maturity": "65 Days",
     "description": "1840's French Heirloom, green to bronze offers a sweet flavor & is a good choice to overwinter, appx. 1/8th tsp (100+ seeds) per request",
     "amount_per_request": "1/8th tsp (100+ seeds) per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "LE9",
+    "category": "Lettuce",
+    "variety": "Tom Thumb Miniature Butterhead Lettuce, Heirloom first brought to market in England in 1858, doesn't take heat. Appx. 1/16tsp",
+    "days_to_maturity": "50-100+ seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "LE10",
+    "category": "Lettuce",
+    "variety": "Winter Density Romaine",
+    "days_to_maturity": "60 Days",
+    "description": "Also known as \"Craquerelle du Midi\" a 19th century French heirloom. Best of both worlds as it starts as a bibb & finishes off as a romaine. Appx. 1/8tsp (100-200 seeds) per request",
+    "amount_per_request": "1/8tsp (100-200 seeds) per request",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -1560,16 +2280,6 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
-    "code": "LE20",
-    "category": "Lettuce",
-    "variety": "Lingua Di Canarino",
-    "days_to_maturity": "50 Days",
-    "description": "Organic Seed, a beautiful, refined, European oakleaf lettuce produce light green 8\" heads with exceptional eating quality over an extended period. Slow to bolt & bitterfree for a good spell. LIMITED!!  Appx. 1/64tsp (30+ seeds) per request",
-    "amount_per_request": "1/64tsp (30+ seeds) per request",
-    "special_notes": "Organic",
-    "link": "https://www.freeheirloomseeds.org"
-  },
-  {
     "code": "LE21",
     "category": "Lettuce",
     "variety": "Cimmaron",
@@ -1590,21 +2300,21 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "LE23",
+    "category": "Lettuce",
+    "variety": "Freckles Romaine",
+    "days_to_maturity": "50-70 Days",
+    "description": "Extra fancy romaine is bright green with purple spots, LIMITED! Appx. 1/32tsp or about 50+ seeds per request",
+    "amount_per_request": "1/32tsp or about 50+ seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "LE24",
     "category": "Lettuce",
     "variety": "Flashy green Butter Oak",
     "days_to_maturity": "54 Days",
     "description": "Organic Seed, Emerald oaks x Flashy troutback, a premium speckled lettuce that is quaint & delicious, LIMITED! appx. 1/64tsp or about 30 seeds per request",
-    "amount_per_request": "1/64tsp or about 30 seeds per request",
-    "special_notes": "Organic",
-    "link": "https://www.freeheirloomseeds.org"
-  },
-  {
-    "code": "LE25",
-    "category": "Lettuce",
-    "variety": "Italienisher Oak Leaf",
-    "days_to_maturity": "55 Days",
-    "description": "Organic Seed, AN absolutely excellent, heat tolerant green oakleaf lettuce, LIMITED! appx. 1/64tsp or about 30 seeds per request",
     "amount_per_request": "1/64tsp or about 30 seeds per request",
     "special_notes": "Organic",
     "link": "https://www.freeheirloomseeds.org"
@@ -1670,16 +2380,6 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
-    "code": "LK4",
-    "category": "Leek",
-    "variety": "Large American Flag",
-    "days_to_maturity": "90-130 days",
-    "description": "Slightly more modern version of the Scotch Flag or Giant of Musselburgh, Winter hardy leek that is easy to grow, typically 2-3\" thick & 9-16\" long. Appx. 1/8+ tsp (60-80 seeds) per request",
-    "amount_per_request": "1/8+ tsp (60-80 seeds) per request",
-    "special_notes": "N/A",
-    "link": "https://www.freeheirloomseeds.org"
-  },
-  {
     "code": "LK5",
     "category": "Leek",
     "variety": "Caranten",
@@ -1700,6 +2400,16 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "LOV",
+    "category": "Lovage",
+    "variety": "Perennial to zone 4, this versatile herb deserves more attention, edible in a variety of ways & is attractive to pollinators. Appx. 1/8+ tsp",
+    "days_to_maturity": "50 seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "MA1",
     "category": "Marjoram",
     "variety": "Sweet Marjoram",
@@ -1710,12 +2420,22 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
-    "code": "MAR1",
+    "code": "MAR2",
     "category": "Marigold",
-    "variety": "Mexican Mint Marigold",
-    "days_to_maturity": "80-95 Days, perennial zones 8-11",
-    "description": "Licorice flavored, edible golden yellow flowers bloom all Summer, leaves are used as a substitute for French Tarragon, also known as \"Mexican Tarragon\", small sample of about 25 seeds per request",
+    "variety": "Crackerjack Mix African Marigold",
+    "days_to_maturity": "N/A",
+    "description": "Early mix of yellow, gold & orange double blossoms on 30\" plants, about 50 seeds per request",
     "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "MAR4",
+    "category": "Marigold",
+    "variety": "Queen Sophia Marigold",
+    "days_to_maturity": "N/A",
+    "description": "AAS winner, French Marigold, gorgeous 2-3\" dark orange blossoms with petals rimmed in gold. Leaves are edible for a flavorful salad green or garnish, appx. 30-40 seeds per request",
+    "amount_per_request": "30-40 seeds per request",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -1736,6 +2456,16 @@
     "days_to_maturity": "50-65 days",
     "description": "A beautiful French Marigold that is bright yellow red towards the center, gorgeous patterning of color on small blooms. This variety is low growing, making it great for companion planting. - appx. 40 seeds per request",
     "amount_per_request": "40 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "MCH1",
+    "category": "Mache",
+    "variety": "Verte de Cambrai Mache",
+    "days_to_maturity": "N/A",
+    "description": "great for overwintering, grown by Thomas Jefferson in 1810 under the name Candia, appx. 1/8+tsp or about 40 seeds per request",
+    "amount_per_request": "1/8+tsp or about 40 seeds per request",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -1806,6 +2536,16 @@
     "days_to_maturity": "105 days Days",
     "description": "Cucumis Melo, very sweet white green flesh surrounded by a white rind. 6-8lb oval fruits, appx. 10-20 seeds per request",
     "amount_per_request": "10-20 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "ME9",
+    "category": "Melon",
+    "variety": "Prescott Fond Blanc Cantaloupe",
+    "days_to_maturity": "88 Days",
+    "description": "3-5 pound fruits, wrinkly, warty, bumpy, thick skinned grey-green, has the appearance of a fairy tale squash, that gives way to deep orange, sweet flesh. 6 seeds per request",
+    "amount_per_request": "Standard",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -1930,6 +2670,16 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "MEW3",
+    "category": "Melon",
+    "variety": "Kleckley's Sweet",
+    "days_to_maturity": "85 Days",
+    "description": "A well reputed old time melon said to be one of the best for home gardeners, producing 25-35lb melons that have a thin green rind & crisp red flesh, about 10 seeds per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "MEW4",
     "category": "Melon",
     "variety": "Garrisonian",
@@ -1940,21 +2690,11 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
-    "code": "MEW5",
-    "category": "Melon",
-    "variety": "Sweet Siberian",
-    "days_to_maturity": "85 Days",
-    "description": "10lb melons have dark green skin & very sweet light orange flesh, about 5 seeds per request",
-    "amount_per_request": "Standard",
-    "special_notes": "N/A",
-    "link": "https://www.freeheirloomseeds.org"
-  },
-  {
     "code": "MEW6",
     "category": "Melon",
     "variety": "Golden Midget",
     "days_to_maturity": "85 Days",
-    "description": "Petite 3lb melons are very unique, with a yellow rind & pink flesh, compact plants are suitable for containers, LIMITED! about 4 seeds per request",
+    "description": "Petite 3lb melons are very unique, with a yellow rind & pink flesh, compact plants are suitable for containers, LIMITED! about 5 or 6 seeds per request",
     "amount_per_request": "Standard",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
@@ -2010,6 +2750,16 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "MEW20",
+    "category": "Melon",
+    "variety": "Crimson Sweet Watermelon",
+    "days_to_maturity": "80-90 Days",
+    "description": "Organic Seed, If I am stranded on an island with one watermelon, this is probably the one I want to have. We are always waiting for crimson sweets to come in season & so very happy when they do. Crisp deep pink flesh in a perfect striped melon that isn't afraid to grow to 25 lbs, appx 8-10 seeds per request",
+    "amount_per_request": "8-10 seeds per request",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "MEW21",
     "category": "Melon",
     "variety": "Greybelle",
@@ -2026,6 +2776,16 @@
     "days_to_maturity": "87 Days",
     "description": "These elongated mid size, light green melons are always a solid pick at market. Sweet pink flesh stays crisp & keeps this old time melon dear to the hearts of many. 10-15 seeds per request",
     "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "MEW23",
+    "category": "Melon",
+    "variety": "Moon & Stars Watermelon",
+    "days_to_maturity": "95 Days",
+    "description": "One of our favorite old time melons, introduced in 1924 & thought to have went extinct until it's rediscovery in 1981, dark green with yellow spots, ranging from 20 to more than 40 lbs!, appx 9 seeds per request",
+    "amount_per_request": "9 seeds per request",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -2090,12 +2850,52 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "MU1",
+    "category": "Mustard",
+    "variety": "Early Mizuna",
+    "days_to_maturity": "N/A",
+    "description": "Vigorous Japanese Heirloom Mustard, with a mild sweet taste, appx. 1/16+tsp or about 50-100 seeds per request",
+    "amount_per_request": "1/16+tsp or about 50-100 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "MU2",
     "category": "Mustard",
     "variety": "Osaka Purple",
     "days_to_maturity": "45 Days",
-    "description": "Organic Seed, A zesty purple mustard, that grows hotter with hot temps, appx. 40 seeds per request",
-    "amount_per_request": "40 seeds per request",
+    "description": "Organic Seed, A zesty purple mustard, that grows hotter with hot temps, appx. 1/32tsp or about 30-45 seeds per request",
+    "amount_per_request": "1/32tsp or about 30-45 seeds per request",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "MU3",
+    "category": "Mustard",
+    "variety": "Red Giant",
+    "days_to_maturity": "N/A",
+    "description": "Organic Seed, Japanese Heirloom, with large purple tinted leaves & a true spicy mustard green taste, appx. 30 seeds per request",
+    "amount_per_request": "30 seeds per request",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "MU4",
+    "category": "Mustard",
+    "variety": "Kekkyu Takana",
+    "days_to_maturity": "55 days",
+    "description": "An exciting addition to our mustard selection! This tasty mustard is also called \"wrapped heart\", in recognition of the tight head that it forms, which is commonly used in pickles. This is also a great mustard for stir fries & salads. Small sample of some rather small seeds, appx. 1/32tsp or about 25 seeds per request",
+    "amount_per_request": "1/32tsp or about 25 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "MU5",
+    "category": "Mustard",
+    "variety": "Yukina Savoy",
+    "days_to_maturity": "N/A",
+    "description": "Organic Seed, Tatsoi look-alike, only bigger, winter hardy, vigorous & tasty, limited! appx. 1/32tsp or about 25 seeds per request",
+    "amount_per_request": "1/32tsp or about 25 seeds per request",
     "special_notes": "Organic",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -2110,12 +2910,62 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "MU7",
+    "category": "Mustard",
+    "variety": "Southern Giant Curled",
+    "days_to_maturity": "30-45 days",
+    "description": "The classic southern mustard green, appx. 1/16+tsp or about 50-100 seeds per request",
+    "amount_per_request": "1/16+tsp or about 50-100 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "MU8",
+    "category": "Mustard",
+    "variety": "Wasabina",
+    "days_to_maturity": "40 days",
+    "description": "Very spicy mustard from Japan has flavor & bite very similar to wasabi. A great addition for gardeners looking for some kick & a unique flavor, appx. 1/32tsp or about 30 seeds per request",
+    "amount_per_request": "1/32tsp or about 30 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "MU9",
     "category": "Mustard",
     "variety": "Mibuna Mustard",
     "days_to_maturity": "41 days",
     "description": "Japanese \"strap\" mustard is similar to mizuna but with smooth leaves & a bit of a wild yet mild mustard taste, appx. 1/16tsp or about 50+ seeds per request",
     "amount_per_request": "1/16tsp or about 50+ seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "MU10",
+    "category": "Mustard",
+    "variety": "Ruby Streaks",
+    "days_to_maturity": "N/A",
+    "description": "Organic, looks like a purple Mizuna but with more spice, appx. 1/32tsp or about 25 seeds per request",
+    "amount_per_request": "1/32tsp or about 25 seeds per request",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "ONG1",
+    "category": "Onion/Green",
+    "variety": "Evergreen Hardy White Scallions, A perennial white scallion also known as \"Nebuka\". Heirloom from Japan originated in the 1880's. Overwinter to get bunches of green onions that can be harvested or divided, appx. 1/8+tsp",
+    "days_to_maturity": "70-100 seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "ONG7",
+    "category": "Onion/Green",
+    "variety": "White Spear",
+    "days_to_maturity": "65 days",
+    "description": "great scallion/green onion, vigorous & high yielding but not quite a hardy as evergreen white, appx. 1/16tsp or about 60 seeds per request",
+    "amount_per_request": "1/16tsp or about 60 seeds per request",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -2200,22 +3050,22 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
-    "code": "ONW4",
-    "category": "Onion/White",
-    "variety": "Early White Grano PRR",
-    "days_to_maturity": "110 Days",
-    "description": "Intermediate/short day large vidalia type onion bred in Texas for it's resistance to pink root rot, Appx. 1/16tsp (50 seeds) per request",
-    "amount_per_request": "1/16tsp (50 seeds) per request",
-    "special_notes": "N/A",
-    "link": "https://www.freeheirloomseeds.org"
-  },
-  {
     "code": "ONW5",
     "category": "Onion/White",
     "variety": "Eclipse L303",
     "days_to_maturity": "110-160 Days",
     "description": "Short Day, southern adapted medium sized onion is mild in flavor making it great for fresh eating as well as cooking. Can be grown to pearl size in northern climates. Appx. 1/16tsp or about 50-65 seeds per request",
     "amount_per_request": "1/16tsp or about 50-65 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "ONY1",
+    "category": "Onion/Yellow",
+    "variety": "Ailsa Craig Exhibition",
+    "days_to_maturity": "N/A",
+    "description": "a classic yellow onion with excellent size potential. Introduced by David Murray in 1887, very limited appx. 20 seeds per request",
+    "amount_per_request": "20 seeds per request",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -2240,6 +3090,36 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "ORA1",
+    "category": "Orach",
+    "variety": "Ruby Red Orach",
+    "days_to_maturity": "N/A",
+    "description": "Organic seed, more of a magenta & an occasional all green plant. Ruby Red Orach is a great alternative to spinach, sometimes called mountain spinach or giant lamb's quarters. A succulent & colorful addition to any salad mix, seeds are somewhat limited, appx. 1/32tsp or about 40 seeds per request",
+    "amount_per_request": "1/32tsp or about 40 seeds per request",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "OR1",
+    "category": "Oregano",
+    "variety": "Greek Oregano",
+    "days_to_maturity": "N/A",
+    "description": "Perennial to zone 4, classic for Greek cooking, appx. 1/64tsp per request",
+    "amount_per_request": "1/64tsp per request",
+    "special_notes": "Perennial",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "OR2",
+    "category": "Oregano",
+    "variety": "Italian Oregano, Perennial to zone 5, this popular variety of oregano is widely used in a variety of cooking styles. Appx. 1/64tsp",
+    "days_to_maturity": "100+ seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "PA1",
     "category": "Parsley",
     "variety": "Forest Green",
@@ -2250,12 +3130,12 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
-    "code": "PA3",
+    "code": "PA2",
     "category": "Parsley",
-    "variety": "Dark Green Italian Flat Leaf Parsley",
-    "days_to_maturity": "72 days",
-    "description": "strong flavor, classic Italian parsley is great fresh or for cooking, appx. 1/8th-1/4tsp, about 100-200 seeds per request",
-    "amount_per_request": "1/8th-1/4tsp",
+    "variety": "Hamburg Root Parsley",
+    "days_to_maturity": "N/A",
+    "description": "classic root parsley yields flat leaves roots up to 10\", appx. 1/8th tsp, about 100 seeds per request",
+    "amount_per_request": "1/8th tsp",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -2300,6 +3180,16 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "PA10",
+    "category": "Parsley",
+    "variety": "Arat Root Parsley",
+    "days_to_maturity": "N/A",
+    "description": "very easy to grow, it's a wonder why these sweet roots are not more widely available. Double the fun with leaves & roots! limited availability, appx. 1/64tsp or about 20-40 seeds, choose PA2 for more seed",
+    "amount_per_request": "1/64tsp or about 20-40 seeds",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "POP4",
     "category": "Poppy",
     "variety": "Pepperbox",
@@ -2310,12 +3200,372 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
-    "code": "PU1",
-    "category": "Purslane",
-    "variety": "Golden Purslane",
-    "days_to_maturity": "50 Days",
-    "description": "Said to have a myriad of health benefits, it's succulent leaves make a tangy addition to any salad, appx. 1/64+tsp or about 50-100 seeds per request",
-    "amount_per_request": "1/64+tsp or about 50-100 seeds per request",
+    "code": "POP7",
+    "category": "Poppy",
+    "variety": "Iceland",
+    "days_to_maturity": "Papaver nudicaule",
+    "description": "(58 days) Short lived perennial produces long standing blossoms of paper white, & various shades of orange, appx. 1/64tsp or about 50-100 seeds per request",
+    "amount_per_request": "1/64tsp or about 50-100 seeds per request",
+    "special_notes": "Perennial",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPH1",
+    "category": "Pepper/Hot",
+    "variety": "Anaheim Chile",
+    "days_to_maturity": "78 Days",
+    "description": "The pepper for Chile Rellenos & so much more. Got it's name being grown for a factory near Anaheim around 1900, appx. 10 seeds per request",
+    "amount_per_request": "10 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPH2",
+    "category": "Pepper/Hot",
+    "variety": "Caribbean Yellow Habanero",
+    "days_to_maturity": "110 days",
+    "description": "One of the hottest Habaneros at around 450,000 scovilles! Thought to have originated in the Yucatan, appx. 10-15 seeds per request",
+    "amount_per_request": "10-15 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPH5",
+    "category": "Pepper/Hot",
+    "variety": "Serrano",
+    "days_to_maturity": "80 Days",
+    "description": "this popular Mexican mountain hot pepper is similar in appearance to Jalapeno, 2 inch long peppers have a nice range of heat & flavor, appx. 10 seeds per request",
+    "amount_per_request": "10 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPH8",
+    "category": "Pepper/Hot",
+    "variety": "Hungarian Hot Wax",
+    "days_to_maturity": "58 days pale yellow/83 red",
+    "description": "Sunset ripening yellow, orange to red make for gorgeous pickled peppers, about 10 seeds per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPH7",
+    "category": "Pepper/Hot",
+    "variety": "Early Jalapeno",
+    "days_to_maturity": "75 Days",
+    "description": "a familiar friend that packs the heat at 4000 to 6500 scovilles, appx 20-25 seeds per request",
+    "amount_per_request": "20-25 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPH9",
+    "category": "Pepper/Hot",
+    "variety": "Red Habanero",
+    "days_to_maturity": "90 day red",
+    "description": "Famous, flavorful extra hot pepper, an extremely pungent Habanero with hints of citrus, 5-10 seeds per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPH11",
+    "category": "Pepper/Hot",
+    "variety": "Birdseye Chili",
+    "days_to_maturity": "120-140 Days",
+    "description": "a spicy little pepper that has found a cross cultural appeal, appx. 5-8 seeds per request",
+    "amount_per_request": "5-8 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPH12",
+    "category": "Pepper/Hot",
+    "variety": "Fresno",
+    "days_to_maturity": "90 day red",
+    "description": "Similar in size, shape & heat to a jalapeno, but more pointed & with an upright growth. Ripens to a bright red. 5-10 seeds per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPH13",
+    "category": "Pepper/Hot",
+    "variety": "Numex Big Jim",
+    "days_to_maturity": "70-100 days",
+    "description": "These came out of New Mexico State University in the 1970's, a very large chili pepper of about 8-12\", heat range is anywhere from mild to med/hot, appx. 10-15 seeds per request",
+    "amount_per_request": "10-15 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPH14",
+    "category": "Pepper/Hot",
+    "variety": "Padron",
+    "days_to_maturity": "75 Days",
+    "description": "A mild pepper, similar in shape to shishito, that also has a variation of heat. Unlike shishito, Padrons tend to get hotter as they ripen to red, appx. 5-10 seeds per request",
+    "amount_per_request": "5-10 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPH16",
+    "category": "Pepper/Hot",
+    "variety": "TAM JalapeÃ±o",
+    "days_to_maturity": "65-80 days",
+    "description": "Developed by Texas A&M, bred for heat, drought & disease resistance. More mild than other Jalapeno's make it great for fresh eating, appx 10 seeds per request",
+    "amount_per_request": "10 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPH18",
+    "category": "Pepper/Hot",
+    "variety": "Red Scotch Bonnet",
+    "days_to_maturity": "95 days",
+    "description": "Capsicum chinense, the famous habanero relative that brings the heat, along with a deep smoky flavor, 5-10 seeds per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPH19",
+    "category": "Pepper/Hot",
+    "variety": "Nu Mex Sandia",
+    "days_to_maturity": "80 days",
+    "description": "A smaller pepper than other Nu Mex types, Sandia is very similar to Anaheim but more consistently hot, a tasty & versatile little pepper bred in 1956 by Dr. Ray Harper, appx 10-15 seeds per request",
+    "amount_per_request": "10-15 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPH20",
+    "category": "Pepper/Hot",
+    "variety": "Nu Mex Joe E Parker",
+    "days_to_maturity": "79 days",
+    "description": "delicious & productive chili is not as hot as Sandia making it a great addition to dishes for those that like a little warmth but don't want to get burned. Mild enough to eat fresh, Well known as a productive & delicious pepper, appx 10-15 seeds per request",
+    "amount_per_request": "10-15 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPH21",
+    "category": "Pepper/Hot",
+    "variety": "Nu Mex Twilight",
+    "days_to_maturity": "90 days",
+    "description": "A decorative & spicy release from the New Mexico State University, good for containers, dozens of small chili ripen from purple, yellow, orange & red. appx 10 seeds per request",
+    "amount_per_request": "10 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPH23",
+    "category": "Pepper/Hot",
+    "variety": "Tobasco",
+    "days_to_maturity": "75-90 days",
+    "description": "Named after the Mexican state near their place of origin in Central America, this world famous pepper registers at about 30,000-50,000 scovilles - appx 10 seeds per request",
+    "amount_per_request": "10 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPH24",
+    "category": "Pepper/Hot",
+    "variety": "Biquinho Yellow",
+    "days_to_maturity": "90-95 days",
+    "description": "Highly productive plant yields an abundance of bright yellow, 1 inch peppers that look like an upside down water drop. With a tolerable heat level of about 500 to 1000 scovilles, this heirloom pepper can be enjoyed fresh or in any dish where a mild amount of spice is desired - appx 10 seeds per request",
+    "amount_per_request": "10 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPH25",
+    "category": "Pepper/Hot",
+    "variety": "Pasilla Bajio",
+    "days_to_maturity": "80-90 days",
+    "description": "Commonly used in Mole, this flavorful heirloom pepper comes in at 1000-2500 SHU - appx 10 seeds per request",
+    "amount_per_request": "10 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPH26",
+    "category": "Pepper/Hot",
+    "variety": "Habanero White",
+    "days_to_maturity": "90-100 days",
+    "description": "Said to be from Peru, this white Habanero has a nice fruity taste but extreme heat at 300,000 to 500,000 SHU - appx 10 seeds per request",
+    "amount_per_request": "10 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPH27",
+    "category": "Pepper/Hot",
+    "variety": "Habanero Orange",
+    "days_to_maturity": "90-100 days",
+    "description": "Classic orange habanero is measuring in at 100,000 to 350,000 SHU - appx 10 seeds per request",
+    "amount_per_request": "10 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPH28",
+    "category": "Pepper/Hot",
+    "variety": "Large Red Cherry Hot",
+    "days_to_maturity": "90-100 days",
+    "description": "The original Cherry Bomb! Dating back nearly 500 years this heirloom gets around! A great pickler at 3000-5000 SHU, tasty & productive over a long season - appx 10 seeds per request",
+    "amount_per_request": "10 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPH30",
+    "category": "Pepper/Hot",
+    "variety": "Santaka",
+    "days_to_maturity": "75 days",
+    "description": "Hailing from Tochigi prefecture in Japan, this small pepper is great for drying, high yielding & uniform, first offered commercially in 1955 - appx 10 seeds per request",
+    "amount_per_request": "10 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPH31",
+    "category": "Pepper/Hot",
+    "variety": "Mushroom Yellow",
+    "days_to_maturity": "95 days",
+    "description": "bell shaped yellow peppers are about 1\" long & about 1.5\" wide at the \"brim\" are born on compact plants  - appx 10 seeds per request",
+    "amount_per_request": "10 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPH32",
+    "category": "Pepper/Hot",
+    "variety": "Bulgarian Carrot",
+    "days_to_maturity": "70 days",
+    "description": "Upright plant bears clusters of 2-3\" bright orange \"carrots\", that when properly grown are both sweet & hot, very tasty & unique pepper was brought to the US in the 1970's - appx 10 seeds per request",
+    "amount_per_request": "10 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPS2",
+    "category": "Pepper/Sweet",
+    "variety": "Pimento L",
+    "days_to_maturity": "95 Days",
+    "description": "Compact growth habit with some resistance to Tobacco Mosaic virus. Produces heart shaped red fruit up to about 5 inches, appx. 10-20 seeds per request",
+    "amount_per_request": "10-20 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPS8",
+    "category": "Pepper/Sweet",
+    "variety": "Golden Greek Pepperoncini",
+    "days_to_maturity": "85 Days",
+    "description": "The classic sweet pepperoncini, can pull a little warmth if allowed to ripen to red. A favorite pickled pepper - Appx. 5-10 seeds per request",
+    "amount_per_request": "5-10 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPS10",
+    "category": "Pepper/Sweet",
+    "variety": "Sweet Banana",
+    "days_to_maturity": "90 Days",
+    "description": "Also known as yellow wax peppers, sweet & crunchy, tapered yellow fruits average about 4-6\" long, 10-15 seeds per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPS12",
+    "category": "Pepper/Sweet",
+    "variety": "Big Red",
+    "days_to_maturity": "75 Days",
+    "description": "Nice blocky classic red peppers, about 4\" in size, thick walled & sweet red peppers great for home & market gardens, appx 20 seed per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPS14",
+    "category": "Pepper/Sweet",
+    "variety": "Lilac Bell",
+    "days_to_maturity": "85 Days",
+    "description": "Sweet, 3-4 lobed peppers are a beautiful lilac purple that turns to red at full maturity, appx. 10-20 seeds per request",
+    "amount_per_request": "10-20 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPS18",
+    "category": "Pepper/Sweet",
+    "variety": "Marconi Red Sweet",
+    "days_to_maturity": "73 Days",
+    "description": "Organic Seed, Red version of the beautiful elongated Italian sweet pepper that grows fruit in excess of 10 inches! Wonderful, stuff & roast these peppers for a sweet treat that melts in your mouth, great for fresh eating as well,  appx. 15-20 seeds per request",
+    "amount_per_request": "15-20 seeds per request",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPS19",
+    "category": "Pepper/Sweet",
+    "variety": "Aconcagua",
+    "days_to_maturity": "95 Days",
+    "description": "This elongated sweet pepper said to originate from Argentina yields beautiful, sweet, 2.5-10 inch peppers, You may want to stake this plant to help hold up it's heavy pepper set. LIMITED AVAILABILITY! appx. 5-7 seeds per request",
+    "amount_per_request": "5-7 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPS20",
+    "category": "Pepper/Sweet",
+    "variety": "Marconi Golden Sweet",
+    "days_to_maturity": "80-90 Days",
+    "description": "Yellow version of the beautiful elongated Italian sweet pepper that grows fruit in excess of 10 inches! Wonderful, stuff & roast these peppers for a sweet treat that melts in your mouth. appx. 10-15 seeds per request",
+    "amount_per_request": "10-15 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPS21",
+    "category": "Pepper/Sweet",
+    "variety": "Corno Di Toro Giallo Sweet",
+    "days_to_maturity": "90-100 Days",
+    "description": "This Italian heirloom named after it's shape, a bulls horn, is caught between the world of sweet & hot peppers, while not fully embracing either, but occasionally reaching 500 scovilles, appx. 10 seeds per request",
+    "amount_per_request": "10 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PPS22",
+    "category": "Pepper/Sweet",
+    "variety": "Sweet Chocolate",
+    "days_to_maturity": "60-85 Days",
+    "description": "relatively early slightly elongated bell pepper, has thick sweet flesh that gets a chocolate tone on the outside & deep red on the inside when ripe, will set fruit in short season areas, released in 1965, appx. 10 seeds per request",
+    "amount_per_request": "10 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "RAD1",
+    "category": "Radish",
+    "variety": "French Breakfast Radishes",
+    "days_to_maturity": "N/A",
+    "description": "Organic Seed, red w/ white tips, favorite salad radish, has a mild taste & young plants can be eaten whole & add great color to salads, appx. 1/8tsp or about 30 seeds per request",
+    "amount_per_request": "1/8tsp or about 30 seeds per request",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "RAD2",
+    "category": "Radish",
+    "variety": "Easter Egg",
+    "days_to_maturity": "N/A",
+    "description": "a classic tri color mix of traditional radishes, appx. 1/8+tsp or about 30-40 seeds per request",
+    "amount_per_request": "1/8+tsp or about 30-40 seeds per request",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -2340,6 +3590,16 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "RAD5",
+    "category": "Radish",
+    "variety": "Minowase Daikon",
+    "days_to_maturity": "45 days",
+    "description": "Classic Japanese daikon that grows up to 24\". Great for early Spring or Fall planting, appx 1/4tsp or about 50 seeds per request",
+    "amount_per_request": "1/4tsp or about 50 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "RAD6",
     "category": "Radish",
     "variety": "Green Meat Daikon",
@@ -2347,6 +3607,26 @@
     "description": "Organic, An unusual miniature daikon that remains crisp with a subtle sweetness, VERY LIMITED!! appx. 10 seeds per request",
     "amount_per_request": "10 seeds per request",
     "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "RAD8",
+    "category": "Radish",
+    "variety": "White Icicle Radishes, juicy & somewhat spicy Heirloom Summer radish, also known as Ladyfinger. Appx. 1/4tsp",
+    "days_to_maturity": "60+ seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "RAD9",
+    "category": "Radish",
+    "variety": "Round Black Spanish Winter Radishes, very spicy Winter storage radish dates back to the 16th century conquistadors. Appx. 1/8+ tsp",
+    "days_to_maturity": "30 seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
   {
@@ -2366,6 +3646,16 @@
     "days_to_maturity": "45 days",
     "description": "1-2\" firm, red fleshed radish, rich flavor is not too mild, not too hot, also called Giant Globe Radish, Appx. 1/4tsp (60-80 seeds) per request",
     "amount_per_request": "1/4tsp (60-80 seeds) per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "RAD12",
+    "category": "Radish",
+    "variety": "Golden Helios",
+    "days_to_maturity": "35 days",
+    "description": "A rare find, this golden/yellow radish will brighten any plate. Sweet & mild radish named after the Greek god of the sun. Appx. 1/8+tsp or about 30-40 seeds per request",
+    "amount_per_request": "1/8+tsp or about 30-40 seeds per request",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -2395,6 +3685,16 @@
     "variety": "Green Luobo Improved",
     "days_to_maturity": "60 days",
     "description": "An elongated Chinese radish with good eating quality up to 10\" long. A choice variety for pickled radishes, Luobo is sweet & will gain a more pungent taste the closer it gets to full sized, very limited! about 20 seeds per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "RAD17",
+    "category": "Radish",
+    "variety": "Misato Rose - Organic Seed",
+    "days_to_maturity": "N/A",
+    "description": "Winter Radish, Green Asian specialty for fermenting, long roots with white tips & green tops, limited! 10-20 seeds per request",
     "amount_per_request": "Standard",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
@@ -2470,12 +3770,142 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "SAV1",
+    "category": "Savory",
+    "variety": "Summer Savory, the sweet, soup essential. Appx. 1/64tsp",
+    "days_to_maturity": "50+ seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "SAV2",
+    "category": "Savory",
+    "variety": "Compact Summer Savory, similar taste as classic summer savory with a more compact, upright growth habit, making it great for containers. Small sample of tiny seeds. Appx. 1/64tsp",
+    "days_to_maturity": "50+ seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "SHI1",
+    "category": "Shiso",
+    "variety": "Green Shiso",
+    "days_to_maturity": "N/A",
+    "description": "aka \"perilla\", a strong tasting herb that appears to be a variant of Korean perilla. This is not the traditional green shiso used in Japanese cooking, appx. 1/16+tsp or about 30-40 seeds per request",
+    "amount_per_request": "1/16+tsp or about 30-40 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "SHI2",
+    "category": "Shiso",
+    "variety": "Red Shiso, the traditional herb to accompany umeboshi plums, appx. 1/64+ tsp",
+    "days_to_maturity": "40-50 seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "SHI3",
     "category": "Shiso",
     "variety": "Korean Perilla",
     "days_to_maturity": "70 days",
     "description": "green leaves have purple blushing on the underside, this green has a potent flavor that in certain Asian dishes appx. 1/16tsp or about 40-50 seeds per request",
     "amount_per_request": "1/16tsp or about 40-50 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "SHU",
+    "category": "Shungiku",
+    "variety": "Edible Chrysanthemum Greens & flower, a flavorful addition to sushi, salads & pickles, appx. 1/8th tsp",
+    "days_to_maturity": "50-100 seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "SO1",
+    "category": "Sorrel",
+    "variety": "Broad-Leaved Sorrel Perennial to zone 3",
+    "days_to_maturity": "N/A",
+    "description": "zesty lemony greens, great cooked or fresh, appx. 1/32 tsp or 50-100 seeds per request",
+    "amount_per_request": "1/32 tsp or 50-100 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "SO2",
+    "category": "Sorrel",
+    "variety": "Red Veined Sorrel",
+    "days_to_maturity": "N/A",
+    "description": "Perennial to zone 3, zesty lemony greens, & striking color. Great cooked or fresh. Appx. 1/64tsp or about 50-80 seeds per request",
+    "amount_per_request": "1/64tsp or about 50-80 seeds per request",
+    "special_notes": "Perennial",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "SPL2",
+    "category": "Paracress",
+    "variety": "A bit different than Spilanthus Oleracea, paracress or Acmella Oleracea has yellow flower balls with a reddish pink center, as opposed to many spilanthus varieties that are all yellow. It does still contain spilanthol, making it a valuable medicinal herb. Appx. 1/64tsp",
+    "days_to_maturity": "30 seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "STR1",
+    "category": "Strawflower",
+    "variety": "Tall Double Mix",
+    "days_to_maturity": "80 days",
+    "description": "the favorite dried flower, in a large blossoms in a range of colors, beautiful in the garden but maintains it's beauty dried for years. Appx. 1/32tsp (50 seeds) per request",
+    "amount_per_request": "1/32tsp (50 seeds) per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "STR2",
+    "category": "Strawflower",
+    "variety": "Golden Yellow",
+    "days_to_maturity": "80 days",
+    "description": "Vibrant yellow strawflowers. Appx. 1/32tsp (50 seeds) per request",
+    "amount_per_request": "1/32tsp (50 seeds) per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "STR3",
+    "category": "Strawflower",
+    "variety": "White",
+    "days_to_maturity": "80 days",
+    "description": "All white strawflower with just a little yellow around the eyes. Appx. 1/32tsp (50 seeds) per request",
+    "amount_per_request": "1/32tsp (50 seeds) per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "TH1",
+    "category": "Thyme",
+    "variety": "English Thyme, Perennial to zone 4, attractive to pollinators, brings depth to your cooking as well as being used in some home remedies, appx. 1/64tsp",
+    "days_to_maturity": "100+ seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "TH2",
+    "category": "Thyme",
+    "variety": "German Thyme, hardy to zone 4, this creeping thyme has a variety of culinary uses. This attractive shrub is also use medicinally by some, appx. 1/64tsp",
+    "days_to_maturity": "100+ seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -2604,8 +4034,8 @@
     "category": "Tomato",
     "variety": "Cherry Orange",
     "days_to_maturity": "77 Days",
-    "description": "produces nice clusters of bite sized orange cherry tomatoes, sweet & delicious! appx. 10 seeds per request",
-    "amount_per_request": "10 seeds per request",
+    "description": "produces nice clusters of bite sized orange cherry tomatoes, sweet & delicious! appx. 10-20 seeds per request",
+    "amount_per_request": "10-20 seeds per request",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -3050,16 +4480,6 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
-    "code": "TO73",
-    "category": "Tomato",
-    "variety": "Mortgage Lifter",
-    "days_to_maturity": "85-90 Days",
-    "description": "Indeterminate, Depression era crop made famous when M.C. Byles paid off his mortgage with it, a classic red beefsteak tomato, with classic tomato taste, appx. 10 seeds per request",
-    "amount_per_request": "10 seeds per request",
-    "special_notes": "N/A",
-    "link": "https://www.freeheirloomseeds.org"
-  },
-  {
     "code": "TO74",
     "category": "Tomato",
     "variety": "Homestead",
@@ -3090,22 +4510,82 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
-    "code": "TOT1",
-    "category": "Tomatillo",
-    "variety": "Toma Verde",
-    "days_to_maturity": "60 Days",
-    "description": "Classic, early green tomatillo. Very vigorous grower for us, 10-20 seeds per request",
-    "amount_per_request": "Standard",
-    "special_notes": "N/A",
-    "link": "https://www.freeheirloomseeds.org"
-  },
-  {
     "code": "TOT4",
     "category": "Tomatillo",
     "variety": "Grande Rio Verde",
     "days_to_maturity": "80 Days",
     "description": "Vigorous upright plant has good disease resistance & produces an abundance of light green tomatillos up to 3\" in diameter. Appx. 20=30 seeds per request",
     "amount_per_request": "20=30 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "TRI4",
+    "category": "Trichocereus",
+    "variety": "Trichocereus Peruvianus",
+    "days_to_maturity": "N/A",
+    "description": "Huancabamba Peru origin. Fast growing columnar cactus. Also known as Peruvian Torch.",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "TUR1",
+    "category": "Turnip",
+    "variety": "Gold Ball Turnip, Record of this heirloom goes back to at least 1854 & it is said to be one of the best turnips, has great storge potential. Appx. 1/8tsp",
+    "days_to_maturity": "100 seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "TUR2",
+    "category": "Turnip",
+    "variety": "Purple Top White Globe Turnip",
+    "days_to_maturity": "N/A",
+    "description": "probably the most widely grown turnip in North America, it is a high yielder & a good looker with great eating quality. Not quite as sweet as some of the all whites, but a delicious & reliable producer.",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "TUR3",
+    "category": "Turnip",
+    "variety": "White Egg, an all white heirloom turnip that was very common in the 18th century. This sweet turnip is so mild it can be eaten fresh. Appx. 1/8tsp",
+    "days_to_maturity": "100 seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "TUR4",
+    "category": "Turnip",
+    "variety": "Seven Top, Commonly grown for it's abundant dark green leaves, the roots are not choice in comparison to other turnips but can be eaten when small. Appx. 1/8tsp",
+    "days_to_maturity": "100 seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "TUR5",
+    "category": "Turnip",
+    "variety": "Shogoin, Clean white roots & mild taste in both tops & roots of this delicious sweet turnip. Appx. 1/8tsp",
+    "days_to_maturity": "100 seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "TUR6",
+    "category": "Turnip",
+    "variety": "Namenia, great variety for growing greens, allows for multiple cuttings of flavorful leaves, Appx. 1/8tsp",
+    "days_to_maturity": "100 seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -3140,6 +4620,116 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "VAL",
+    "category": "Valerian",
+    "variety": "Valeriana Officinalis, hardy perennial herb with centuries old traditional use in medicine. The \"mellow\" herb whose active ingredient is still widely used as a relaxant in pharmacopeia. Easy to grow perennial, small sample, save your seeds!! Appx. 1/64tsp",
+    "days_to_maturity": "15-30 seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "VI1",
+    "category": "Viola",
+    "variety": "Johnny Jump Up Helen Mount, timeless favorite with edible tricolor blossoms of purple, yellow & white. Perennial zones 3-9. Appx. 1/64tsp",
+    "days_to_maturity": "40-60 seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "YA1",
+    "category": "Yarrow",
+    "variety": "White Yarrow",
+    "days_to_maturity": "N/A",
+    "description": "very hardy perennial known for it's medicinal value. A classic flower loved by pollinators. Appx. 1/32tsp or about 200+ seeds per request",
+    "amount_per_request": "1/32tsp or about 200+ seeds per request",
+    "special_notes": "Perennial",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "YA2",
+    "category": "Yarrow",
+    "variety": "Golden Yarrow, very hardy perennial known for it's medicinal value. Yellow Version of the classic flower, loved by pollinators. Appx. 1/64tsp",
+    "days_to_maturity": "100+ seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "ZI2",
+    "category": "Zinnia",
+    "variety": "State Fair Mix Zinnia",
+    "days_to_maturity": "N/A",
+    "description": "Old fashioned Zinnia grows to about 30\" tall with large single & double blossoms in a variety of vibrant colors include pink, orange, purple, magenta, lavender & red, appx. 1/4 tsp, about 50 seeds per request",
+    "amount_per_request": "1/4 tsp",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "ZI4",
+    "category": "Zinnia",
+    "variety": "Thumbelina Mix Zinnia",
+    "days_to_maturity": "N/A",
+    "description": "Organic Seed, This popular dwarf zinnia variety is one of our favorites to grow & enjoy. A nice mix of colors that will keep you & the butterflies happy. Appx. 1/4tsp or about 50 seeds per request",
+    "amount_per_request": "1/4tsp or about 50 seeds per request",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "ZI5",
+    "category": "Zinnia",
+    "variety": "California Giant Mix",
+    "days_to_maturity": "55 days",
+    "description": "Dating to 1927, this zinnia is always a pleaser with 4-5\" double blossoms in a nice range of classic zinnia colors. Appx. 1/2tsp (50 seeds) per request",
+    "amount_per_request": "1/2tsp (50 seeds) per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "ZI6",
+    "category": "Zinnia",
+    "variety": "Lilliput Mix Zinnia",
+    "days_to_maturity": "N/A",
+    "description": "one of our favorite zinnia, semi-dwarf habit produces extremely full blossoms. Classic zinnia colors include pink, orange, purple, magenta, lavender & red, appx. 1/4tsp or about 50 seeds per request",
+    "amount_per_request": "1/4tsp or about 50 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "ZI9",
+    "category": "Zinnia",
+    "variety": "Chippendale Daisy",
+    "days_to_maturity": "70-80 days",
+    "description": "Zinnia Haageana, Bicolor single blooms go from bright yellow at the tips fading in to deep orange at the center. An exciting & unique zinnia that offers a lively addition to any garden. LIMITED! appx. 1/16tsp or about 30-40 seeds per request",
+    "amount_per_request": "1/16tsp or about 30-40 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "ART1",
+    "category": "Artichoke",
+    "variety": "Green Globe Artichoke",
+    "days_to_maturity": "perennial",
+    "description": "The classic green artichoke, produces giant purple thistle flowers when it goes to seed, appx. 1/4tsp 0r about 20-30 seeds per request",
+    "amount_per_request": "1/4tsp 0r about 20-30 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "BAR",
+    "category": "Common Barley  Organic, Barley is a staple grain with many uses. Considered a sensitive plant, successful growers will have paid close attention to crop rotation, appx. 1/2",
+    "variety": "1 tbsp",
+    "days_to_maturity": "N/A",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "BNB1",
     "category": "Bean",
     "variety": "Strike",
@@ -3147,6 +4737,36 @@
     "description": "High yielding classic white seeded green bean, appx. 10-15 seeds per request",
     "amount_per_request": "10-15 seeds per request",
     "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "BNB3",
+    "category": "Bean",
+    "variety": "Tavera, Bush Filet Bean,",
+    "days_to_maturity": "54 days",
+    "description": "Organic Seed, medium sized plants producing \"extra fine\" filet beans of excellent eating quality, some disease resistance but not as hardy as Tobago. Excellent green filet bean. appx. 12 seeds per request",
+    "amount_per_request": "12 seeds per request",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "BNB4",
+    "category": "Bean",
+    "variety": "Tobago, Bush Filet Bean,",
+    "days_to_maturity": "54 days",
+    "description": "Very refined, uniform growing & high yielding, green filet bean. appx. 10 seeds per request",
+    "amount_per_request": "10 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "BNB5",
+    "category": "Bean",
+    "variety": "Celine, Bush Wax/Filet Bean,",
+    "days_to_maturity": "55 days",
+    "description": "Organic Seed, Very unique lavender wax filet bean. This bean has a lot going for it!! Purple on the outside & yellow inside. Very tasty & eye catching. This is a \"plant variety protected\" seed, so seeds saved from this may be grown but you can't legally sell them while the patent is active. appx. 8 seeds per request",
+    "amount_per_request": "8 seeds per request",
+    "special_notes": "Organic",
     "link": "https://www.freeheirloomseeds.org"
   },
   {
@@ -3176,6 +4796,16 @@
     "days_to_maturity": "52 days",
     "description": "Smooth green pods are flat & bear white seeds. A tender & uniform, modern OP Italian flat bean, PVP, seed grown from this can not legally be resold while the PVP is active. appx. 10 seeds per request",
     "amount_per_request": "10 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "BNB9",
+    "category": "Bean",
+    "variety": "Compass, Bush Filet Bean,",
+    "days_to_maturity": "54 days",
+    "description": "A longer filet bean than the next 2 on our list, coming in at 6\" a very thin, green filet bean with great flavor & medium disease resistance. appx. 8 seeds per request",
+    "amount_per_request": "8 seeds per request",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -3226,6 +4856,56 @@
     "days_to_maturity": "55 days",
     "description": "Good producer of 5-7\" deep green pods that are known for holding their fine quality. Resistant to BBS, CBMV, NY15, CTV, tolerant to R. 10-20 seeds per request",
     "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "BNB19",
+    "category": "Bean",
+    "variety": "Gold Rush, yellow bush wax bean, Organic",
+    "days_to_maturity": "54 days",
+    "description": "high yield & excellent flavor, stringless yellow pods, appx. 10-15 seeds per request",
+    "amount_per_request": "10-15 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "BNB20",
+    "category": "Bean",
+    "variety": "Cherokee Black Seed, yellow bush wax bean,",
+    "days_to_maturity": "50-58 days",
+    "description": "A yellow podded wax bean yields black beans when mature. Wax pods are great for fresh eating & plant is disease resistant as well as heat tolerant, appx. 10-15 seeds per request",
+    "amount_per_request": "10-15 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "BNB21",
+    "category": "Bean",
+    "variety": "Roma II, Bush Green Bean,",
+    "days_to_maturity": "59 days",
+    "description": "A true flat bush Romano. Easy to pick clusters on an upright bush. Resistant to CBMV, NY15, appx. 12-18 seeds per request",
+    "amount_per_request": "12-18 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "BNB22",
+    "category": "Bean",
+    "variety": "Blue Lake 274 Bush Bean",
+    "days_to_maturity": "50-70 days",
+    "description": "The classic green string bean with a bush habit growth makes this an excellent choice for gardeners just starting out - appx. 10-15 seeds per request",
+    "amount_per_request": "10-15 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "BNB23",
+    "category": "Bean",
+    "variety": "Dragon Langerie, Bush Wax Bean,",
+    "days_to_maturity": "57 days",
+    "description": "Sweet creamy yellow pods with purple stripes. 19th century heirloom from the Netherlands. appx. 12 seeds per request",
+    "amount_per_request": "12 seeds per request",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -3350,6 +5030,16 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "BND10",
+    "category": "Bean",
+    "variety": "Jacob's Cattle, Dry Bean,",
+    "days_to_maturity": "88 days",
+    "description": "Red speckles on white beans are said to look like the markings on cattle. Harvested early this dry bean also makes an excellent shell bean. Originating from the Passamaquoddy tribe, appx. 10-15 seeds per request",
+    "amount_per_request": "10-15 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "BND11",
     "category": "Bean",
     "variety": "Pinto Bean",
@@ -3357,6 +5047,16 @@
     "description": "rganic Seed, The classic & preferred bean for re-frying, appx. 15 seeds per request",
     "amount_per_request": "15 seeds per request",
     "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "BNP1",
+    "category": "Bean",
+    "variety": "Kentucky Wonder Brown Pole Bean",
+    "days_to_maturity": "55 days",
+    "description": "Organic Seed, Rather large light green pods on a vigorous vine, 10-12 seeds per request",
+    "amount_per_request": "Standard",
+    "special_notes": "Organic",
     "link": "https://www.freeheirloomseeds.org"
   },
   {
@@ -3370,6 +5070,16 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "BNP12",
+    "category": "Bean",
+    "variety": "Seychelles, Pole Bean,",
+    "days_to_maturity": "55 days",
+    "description": "2017 AAS winner produces ridiculous amounts of stringless round podded green beans. appx. 10-15 seeds per request",
+    "amount_per_request": "10-15 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "BNF1",
     "category": "Fava Bean",
     "variety": "Broad Windsor Fava Bean",
@@ -3380,12 +5090,12 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
-    "code": "BNG1",
+    "code": "BNG2",
     "category": "Garbanzo Bean",
-    "variety": "Garbanzo Bean",
+    "variety": "Black Garbanzo Bean",
     "days_to_maturity": "100 days",
-    "description": "Organic Seed, A great cover crop for breaking up tough soils & is also a nitrogen fixer. In addition to all it's traditional uses as a chickpea, garbanzo beans also make a great sprouted vegetable. appx. 15 seeds per request",
-    "amount_per_request": "15 seeds per request",
+    "description": "Organic, A great cover crop for breaking up tough soils & is also a nitrogen fixer. In addition to all it's traditional uses as a chickpea, black garbanzo beans are also used commonly as a sprouted vegetable. appx. 20 seeds per request",
+    "amount_per_request": "20 seeds per request",
     "special_notes": "Organic",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -3470,6 +5180,16 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "BNY6",
+    "category": "Bean",
+    "variety": "Red Noodle Yard Long Bean",
+    "days_to_maturity": "90 days",
+    "description": "14-18\" deep red pods are great in stir fries, LIMITED AVAILABILITY! 3 seeds per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "BNY8",
     "category": "Bean",
     "variety": "Asparagus Yard Long Pole Bean",
@@ -3487,6 +5207,26 @@
     "description": "Organic Seed, Edible blue & sometimes pink flowers make a great garnish & have a mild cucumber taste. Great for pollinators. Seed is a valuable source of GLA. About 25 seeds per request",
     "amount_per_request": "Standard",
     "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "BT1",
+    "category": "Beet",
+    "variety": "Bull's Blood",
+    "days_to_maturity": "N/A",
+    "description": "prized for it's brilliant red leaf production, this classic red beet dates back to the 1800's, appx. 1/2tsp or 50+ seeds per request",
+    "amount_per_request": "1/2tsp or 50+ seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "BT3",
+    "category": "Beet",
+    "variety": "Cylindra",
+    "days_to_maturity": "N/A",
+    "description": "long red beets with sweet flavor. appx. 1/2tsp or 50+ seeds per request",
+    "amount_per_request": "1/2tsp or 50+ seeds per request",
+    "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
   {
@@ -3560,6 +5300,16 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "BU1",
+    "category": "Buckwheat",
+    "variety": "Common Buckwheat",
+    "days_to_maturity": "N/A",
+    "description": "Organic, food grain, animal feed & excellent cover crop, makes calcium & phosphorous available for the next crop. appx. 1/2tsp or about 40-50 seeds per request",
+    "amount_per_request": "1/2tsp or about 40-50 seeds per request",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "BU2",
     "category": "Buckwheat",
     "variety": "Japanese Buckwheat",
@@ -3600,12 +5350,62 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "CHD1",
+    "category": "Chard",
+    "variety": "Fordhook Giant Chard, White stem, the standard swiss chard, introduced by Burpee in 1934. Appx. 1/2tsp",
+    "days_to_maturity": "40 seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CHD2",
+    "category": "Chard",
+    "variety": "Pink Lipstick Chard",
+    "days_to_maturity": "N/A",
+    "description": "neon pink, brings a great splash of color with traditional chard taste, appx. 1 tsp or 50-100 seeds per request",
+    "amount_per_request": "1 tsp or 50-100 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CHD3",
+    "category": "Chard",
+    "variety": "Ruby Red or Rhubarb Chard, Candy apple red stems with dark green, red-veined leaves,  appx. 1/2tsp",
+    "days_to_maturity": "40 seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CHD4",
+    "category": "Chard",
+    "variety": "Lucullus Chard, A vigorous white leaf chard that is sweet fresh or cooked. Appx. 1/2+tsp",
+    "days_to_maturity": "30-50 seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "CHD5",
     "category": "Chard",
     "variety": "Bright Lights",
     "days_to_maturity": "55 days",
     "description": "1998 AAS winner, this rainbow chard is well adapted & has a great range of brilliant colors. Appx. 1 tsp (60-80 seeds) per request",
     "amount_per_request": "1 tsp (60-80 seeds) per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CHD6",
+    "category": "Chard",
+    "variety": "Orange Chard, Dark green leaves on a bright orange stem make a striking addition to any garden. Vigorous & sweet, great look for landscaping as well, Appx. 1/2+tsp",
+    "days_to_maturity": "30-50 seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -3690,6 +5490,26 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "CIL2",
+    "category": "Cilantro",
+    "variety": "Slow Bolt, classic cilantro with a good harvest window. Appx. 1/2tsp",
+    "days_to_maturity": "50-80 seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CIL3",
+    "category": "Cilantro",
+    "variety": "Confetti",
+    "days_to_maturity": "30-35 days baby leaf, 80-100 days seed",
+    "description": "ferny leaf growth makes this an excellent choice for baby leaf production. Great cilantro flavor, Appx. 1/2tsp (50-80 seeds) per request",
+    "amount_per_request": "1/2tsp (50-80 seeds) per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "CIL4",
     "category": "Cilantro",
     "variety": "Leisure",
@@ -3710,12 +5530,12 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
-    "code": "CNM2",
+    "code": "CNM3",
     "category": "Corn",
-    "variety": "Hickory King White Dent Corn",
-    "days_to_maturity": "115 days",
-    "description": "A drought/heat tolerant white dent corn that is well used for hominy, as the skin slips off easily - Appx. 30-40 seeds per",
-    "amount_per_request": "30-40 seeds per",
+    "variety": "Pencil Cob Corn",
+    "days_to_maturity": "75-100 Days",
+    "description": "Aptly named for its thin cob, this corn is famous for making grits & very sweet cornbread. A dent corn often used for roasting is flavorful in milk stage for creaming or frying & renowned for it's \"true corn flavor\", appx. 30-50 seeds per request",
+    "amount_per_request": "30-50 seeds per request",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -3747,6 +5567,26 @@
     "description": "Organic Seed, A great, dependable blue flour corn, also doubles as an ornamental, Appx 25 kernels per request",
     "amount_per_request": "Standard",
     "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CNM9",
+    "category": "Corn",
+    "variety": "Earth Tones Dent",
+    "days_to_maturity": "100 Days",
+    "description": "Gorgeous mixed color pallet makes an outstanding decorative corn at 8-10\" long, also great for milling, Appx 25 seeds per request",
+    "amount_per_request": "25 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CNM10",
+    "category": "Corn",
+    "variety": "Oaxacan Green",
+    "days_to_maturity": "95 Days",
+    "description": "Great ornamental & culinary value! This southern Mexico dent corn is a necessary ingredient if you want green cornbread with your green eggs & ham! LIMITED! Appx 24 kernels per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
   {
@@ -3790,6 +5630,16 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "CNO2",
+    "category": "Corn",
+    "variety": "Carousel Ornamental Mini Popcorn",
+    "days_to_maturity": "105 Days",
+    "description": "produces 4-5 inch ears of vividly colored ornamental corn, that can be used as popcorn, Appx. 1/2+tsp or about 30-50 seeds per request",
+    "amount_per_request": "1/2+tsp or about 30-50 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "CNO3",
     "category": "Corn",
     "variety": "Wampum",
@@ -3810,12 +5660,52 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "CNO7",
+    "category": "Corn",
+    "variety": "Indian Ornamental Corn",
+    "days_to_maturity": "104 Days",
+    "description": "The classic ornamental corn produces a nice array of earth tones, both soft & deep. 8-10inch ears. Often called Indian Rainbow Corn. appx. 30-50 seeds per request",
+    "amount_per_request": "30-50 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CNP1",
+    "category": "Corn",
+    "variety": "Miniature Colored Popcorn",
+    "days_to_maturity": "105 Days",
+    "description": "Each stalk yields 2-3 multicolored ears that are 3-4\" long. A cute decorative corn in yellows, brown, oranges & maroon, also can be used for popcorn, but results may be a little inconsistent. Appx 30-40 kernels per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "CNP2",
     "category": "Corn",
     "variety": "Japanese Hulless",
     "days_to_maturity": "90 Days",
     "description": "This plant produces up to 6 ears that are about 4\" long. This popcorn is prized because of it's very thin outer skin, that makes for some of the most enjoyable popcorn eating. Appx 1 tsp or 30-40 kernels per request",
     "amount_per_request": "1 tsp or 30-40 kernels per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CNP3",
+    "category": "Corn",
+    "variety": "Dakota Black Popcorn",
+    "days_to_maturity": "100 Days",
+    "description": "Organic Seed, Compact plant that produces 1 ear, renowned for great quality popcorn, Striking dark color is very decorative, Very limited!! Appx 30 seeds per request",
+    "amount_per_request": "30 seeds per request",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CNP5",
+    "category": "Corn",
+    "variety": "Calico Popcorn",
+    "days_to_maturity": "105 Days",
+    "description": "A very decorative multicolored popcorn, kernels are larger than most popcorns, but smaller than most ornamental corns Appx. 30 seeds per",
+    "amount_per_request": "30 seeds per",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -3860,6 +5750,46 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "CNS9",
+    "category": "Corn",
+    "variety": "Stowells Evergreen Sweet Corn",
+    "days_to_maturity": "75-100 Days",
+    "description": "Dating back to 1848, this old time sweet white corn is well renowned as \"king of all white sweet corn varieties\" appx. 30-40 seeds per request",
+    "amount_per_request": "30-40 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "CNS11",
+    "category": "Corn",
+    "variety": "Double Standard",
+    "days_to_maturity": "95 Days",
+    "description": "Organic Seed, Finally on our list! The first open pollinated, bicolor, sweet corn! 7\" cobs that are packed with real old time corn taste. LIMITED! Appx 30 kernels per request",
+    "amount_per_request": "Standard",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "ECH1",
+    "category": "Echinacea",
+    "variety": "Echinacea Purpurea, the famous prairie flower touted the world over for boosting the immune system. Appx. 1/4tsp",
+    "days_to_maturity": "50+ seeds per request",
+    "description": "",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "ECH3",
+    "category": "Echinacea",
+    "variety": "Pale Purple",
+    "days_to_maturity": "N/A",
+    "description": "Echinacea Pallida, this thin petaled pale purple coneflower blooms earlier than echinacea purperea. LIMITED! appx. 20 seeds per request",
+    "amount_per_request": "20 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "GO1",
     "category": "Gourd",
     "variety": "Caveman's Club Gourd",
@@ -3870,12 +5800,42 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "GO3",
+    "category": "Gourd",
+    "variety": "Dipper, Extra Long Handle,",
+    "days_to_maturity": "120 days",
+    "description": "This vintage gourd is green with white mottling. The handle extending from it's bulbous body is usually curled & can sometimes reach 3 ft long! - appx. 6-8 seeds per request",
+    "amount_per_request": "6-8 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "GO4",
     "category": "Gourd",
     "variety": "Pear Bi-color",
     "days_to_maturity": "95 days",
     "description": "C. Pepo, unlike our other gourds, this \"gourd\" is actually a squash, so be aware it may cross with some of your squash if you are trying to save seeds. This is a very nice decorative gourd with some areas being green & others being bright yellow, with white striping, pear shaped gourds are 2-3\", LIMITED AVAILABILITY! appx. 6 seeds per request",
     "amount_per_request": "6 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "GO5",
+    "category": "Gourd",
+    "variety": "Speckled Swan Gourd",
+    "days_to_maturity": "120 days",
+    "description": "A round base about 8\" in diameter with a long, swan like, neck, in shades of green with white spots, make this a very prized decorative gourd, LIMITED! 4 seeds per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "GOL2",
+    "category": "Gourd, Luffa",
+    "variety": "(110 days) Traditional Luffa aegyptiaca with so many wonderful uses. Edible & very useful for sustainable sponges. Historically used for many things",
+    "days_to_maturity": "N/A",
+    "description": "such as insulation & even filters for steam engines - LIMITED! appx. 6-8 seeds per request",
+    "amount_per_request": "6-8 seeds per request",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -3930,13 +5890,93 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
-    "code": "PE8",
-    "category": "Pea",
-    "variety": "Sugar Ann Snap Pea",
-    "days_to_maturity": "51 Days",
-    "description": "The earliest snap pea, 20\" vines can be grown with or without support, appx. 15 seeds per request",
-    "amount_per_request": "15 seeds per request",
+    "code": "NA6",
+    "category": "Nasturtium",
+    "variety": "Bloody Mary",
+    "days_to_maturity": "60 Days",
+    "description": "Striking single & bicolor blossoms are very classy & show beautiful, sophisticated patterns, in colors of cream, magenta & coral red. Sometimes trails but plant is generally compact. SUPER LIMITED! appx. 4 or 5 seeds per request",
+    "amount_per_request": "4 or 5 seeds per request",
     "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "OK1",
+    "category": "Okra",
+    "variety": "Emerald",
+    "days_to_maturity": "55-70 Days",
+    "description": "Originally developed by the Campbell's soup company in the 1950's, these okras grow tall & large. Appx. 1tsp (50 seeds) per request",
+    "amount_per_request": "1tsp (50 seeds) per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "OK2",
+    "category": "Okra",
+    "variety": "Clemson Spineless",
+    "days_to_maturity": "55 Days",
+    "description": "AAS winner is a classic known for it's smooth texture. - Appx. 1/2tsp (20-30 seeds) per request",
+    "amount_per_request": "1/2tsp (20-30 seeds) per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "OK8",
+    "category": "Okra",
+    "variety": "Jade",
+    "days_to_maturity": "65 Days",
+    "description": "U of Arkansas release from 1991, not quite an heirloom, but it will be around for a while, due to it's early delivery of masses of tender green okra, appx. 1/4+tsp or about 25 seeds per request",
+    "amount_per_request": "1/4+tsp or about 25 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "OK9",
+    "category": "Okra",
+    "variety": "Cow's Horn",
+    "days_to_maturity": "65 Days",
+    "description": "Civil war era heirloom can bear pods up to 14\" long & still maintain eating quality, about 30 seeds per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "OK10",
+    "category": "Okra",
+    "variety": "Blondy",
+    "days_to_maturity": "50 Days",
+    "description": "Pale green pods have the tenderness that comes with a lot of lighter colored vegetables, dwarf plants mature early & generally stay below 4ft, about 25 seeds per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "OK11",
+    "category": "Okra",
+    "variety": "Star of David",
+    "days_to_maturity": "60 Days",
+    "description": "Beefy pods are heavily ribbed creating the appearance of a star when sliced, straight stalks can grow up to 10ft high, about 25 seeds per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "OK12",
+    "category": "Okra",
+    "variety": "Beck's Big Buck",
+    "days_to_maturity": "85 Days",
+    "description": "Organic Seed, When the Beck family bought their farm in Oklahoma in 1968 they found this okra in the abandoned garden, bearing the biggest pods they have ever seen they grew it out & kept this amazing huge & delicious okra around for us to enjoy. LIMITED! about 10 seeds per request",
+    "amount_per_request": "Standard",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PE10",
+    "category": "Pea/snap",
+    "variety": "Sugar Daddy",
+    "days_to_maturity": "74 Days",
+    "description": "Organic Seed, this easy to pick, stringless snap pea, has great eating quality as well as good resistance to powdery mildew, appx. 12-18 seeds per request",
+    "amount_per_request": "12-18 seeds per request",
+    "special_notes": "Organic",
     "link": "https://www.freeheirloomseeds.org"
   },
   {
@@ -3946,6 +5986,26 @@
     "days_to_maturity": "63 Days",
     "description": "Organic Seed, the classic sugar pea for stir fries & is also great for fresh eating, best harvested before peas fully form, appx. 15-20 seeds per request",
     "amount_per_request": "15-20 seeds per request",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PE31",
+    "category": "Pea",
+    "variety": "Oregon Giant Snow Pea",
+    "days_to_maturity": "N/A",
+    "description": "Organic Seed, large pods with sweet berries, resistant variety bred at OSU, appx. 10-15 seeds per request",
+    "amount_per_request": "10-15 seeds per request",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "PE32",
+    "category": "Pea",
+    "variety": "Oregon Sugar Pod II Snow Peas",
+    "days_to_maturity": "N/A",
+    "description": "Organic Seed, said to be the most popular edible pod pea variety in the world, 4\" pods on short vines. appx. 10-15 seeds per request",
+    "amount_per_request": "10-15 seeds per request",
     "special_notes": "Organic",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -4124,8 +6184,8 @@
     "category": "Pumpkin",
     "variety": "Marina Di Chioggia",
     "days_to_maturity": "100 days",
-    "description": "C. Maxima, 6-12 lb totally bumpy, grey blue pumpkin of superior eating quality. Not only is it tasty but it makes for a unique ornamental. Originally from South America, this squash was brought to Spain & later became popular in Venice in the late 1600's VERY LIMITED! appx. 5 seeds per request",
-    "amount_per_request": "5 seeds per request",
+    "description": "C. Maxima, 6-12 lb totally bumpy, grey blue pumpkin of superior eating quality. Not only is it tasty but it makes for a unique ornamental. Originally from South America, this squash was brought to Spain & later became popular in Venice in the late 1600's VERY LIMITED! appx. 5-7 seeds per request",
+    "amount_per_request": "5-7 seeds per request",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -4170,12 +6230,62 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "RY1",
+    "category": "Rye",
+    "variety": "Winter Rye, Organic, food grain, & excellent cover crop, threshes easily. Appx. 1 tsp",
+    "days_to_maturity": "100 seeds",
+    "description": "per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "SOG1",
     "category": "Sorghum",
     "variety": "Martin Milo Sorghum",
     "days_to_maturity": "70-80 days",
     "description": "The drought tolerant survivor of the dreaded milo disease. This is the old time sorghum is ready to grow! A great classic producer of the sorghum grain. Appx. 1/4+tsp (30-40 seeds) per request",
     "amount_per_request": "1/4+tsp (30-40 seeds) per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "SPN1",
+    "category": "Spinach",
+    "variety": "Giant Noble",
+    "days_to_maturity": "50 days",
+    "description": "Up to 2ft leaves! Giant smooth leaf spinach with an upright growth habit, appx. 1/2tsp or 80-150 seeds per request",
+    "amount_per_request": "1/2tsp or 80-150 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "SPN2",
+    "category": "Spinach",
+    "variety": "Bloomsdale",
+    "days_to_maturity": "N/A",
+    "description": "Organic Seed, Heavily savoyed, upright spinach is an old standard, appx. 1/8 tsp or about 30 seeds per request",
+    "amount_per_request": "1/8 tsp or about 30 seeds per request",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "SPN3",
+    "category": "Spinach",
+    "variety": "Viroflay",
+    "days_to_maturity": "50 days",
+    "description": "A popular 17th century heirloom that was widely grown in France. This sweet spinach has low levels of oxalic acid & vigorously grows leaves to 10\", appx. 1/2tsp or about 80-150 seeds per request",
+    "amount_per_request": "1/2tsp or about 80-150 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "SPN4",
+    "category": "Spinach",
+    "variety": "Tetragonia aka New Zealand Spinach",
+    "days_to_maturity": "N/A",
+    "description": "a great warm weather alternative to spinach, branches & vines forever, providing abundant spinach like leaves from a small space, appx. 10-12 seeds per request",
+    "amount_per_request": "10-12 seeds per request",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -4240,6 +6350,26 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "SQS4",
+    "category": "Squash(Summer)",
+    "variety": "Saffron Yellow Summer Squash",
+    "days_to_maturity": "N/A",
+    "description": "prolific, sweet & tender, almost straight neck, very popular Summer squash, 8-12 seeds per request",
+    "amount_per_request": "Standard",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "SQS5",
+    "category": "Squash(Summer)",
+    "variety": "Yellow Crookneck Summer Squash",
+    "days_to_maturity": "N/A",
+    "description": "old time favorite always delivers sweet & delicious squash. Appx. 8-12 seeds per request",
+    "amount_per_request": "8-12 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "SQS6",
     "category": "Squash(Summer)",
     "variety": "Tromboncino Summer/Winter Squash",
@@ -4260,6 +6390,46 @@
     "link": "https://www.freeheirloomseeds.org"
   },
   {
+    "code": "SQS8",
+    "category": "Squash(Summer)",
+    "variety": "Costata Romanesca Zucchini",
+    "days_to_maturity": "N/A",
+    "description": "Italian heirloom, ribbed zucchini grows up to 20 lbs. & still delivers great taste. Our favorite zucchini!, appx. 8-12 seeds per request",
+    "amount_per_request": "8-12 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "SQS9",
+    "category": "Squash(Summer)",
+    "variety": "Trieste White Zucchini, C. Pepo",
+    "days_to_maturity": "45 days",
+    "description": "This white zucchini is best known for it's creamy texture & sweet flavor. Flavor peaks early so keep these vines well picked for an abundant harvest. appx. 6 seeds per request",
+    "amount_per_request": "6 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "SQS10",
+    "category": "Squash(Summer)",
+    "variety": "Cocozelle Zucchini, C. Pepo",
+    "days_to_maturity": "48 days",
+    "description": "Organic Seed, Italian heirloom from the 1800's is still widely grown today & for good reason. This striped zucchini is always one of our favorites. appx. 8-12 seeds per request",
+    "amount_per_request": "8-12 seeds per request",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "SQS12",
+    "category": "Squash(Summer)",
+    "variety": "Lebanese White Bush, C. Pepo",
+    "days_to_maturity": "45 days",
+    "description": "AKA \"Vegetable Marrow White\", slender white squash are very sweet & tender when harvested early, but has a tougher skin than most summer squash, or fill out to make a great zucchini type stuffing squash,  bush habit is not as high yielding as some vines, but fits in smaller spaces, appx. 10-12 seeds per request",
+    "amount_per_request": "10-12 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
     "code": "SQS13",
     "category": "Squash(Summer)",
     "variety": "Scallop Yellow Bush Summer Squash",
@@ -4276,6 +6446,86 @@
     "days_to_maturity": "80 days",
     "description": "C. Pepo, somewhat similar to cocozelle zuchinni but fruits light/dark striped green fruits grow wider towards the blossom end making them a bit more oblong in shape. This sweet tender heirloom summer squash made it's way to the states from England in the 1800's. Compact bush habit makes this a great choice for those limited on space. A nice squash for stuffing, getting hungry just thinking about it;)) Appx. 8-12 seeds per request",
     "amount_per_request": "8-12 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "SQS15",
+    "category": "Squash(Summer)",
+    "variety": "Round Zucchini, C. Pepo",
+    "days_to_maturity": "52 days",
+    "description": "Abundant producer of 3-4\" Zucchini globes, that are deep to light green with cream colored spots or mottling. appx. 8-10 seeds per request",
+    "amount_per_request": "8-10 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "SQS16",
+    "category": "Squash(Summer)",
+    "variety": "Caserta Zucchini, C. Pepo",
+    "days_to_maturity": "65 days",
+    "description": "Bush habit, cocozelle type zucchini that retain excellent eating quality up to 16 inches, appx. 10 seeds per request",
+    "amount_per_request": "10 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "SQS17",
+    "category": "Squash(Summer)",
+    "variety": "Dark Green Zucchini, C. Pepo",
+    "days_to_maturity": "50-65 days",
+    "description": "Organic Seed, Bush habit, classic zucchini is vigorous & productive, harvest at 5-9 inches for best flavor, appx. 10-12 seeds per request",
+    "amount_per_request": "10-12 seeds per request",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "SQS18",
+    "category": "Squash(Summer)",
+    "variety": "Ronde De Nice, C. Pepo",
+    "days_to_maturity": "45 days",
+    "description": "Bush habit, a light green, round, zucchini type squash, produces plenty of delicious globes, best harvested at 2-4\", appx. 10-12 seeds per request",
+    "amount_per_request": "10-12 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "SQS19",
+    "category": "Squash(Summer)",
+    "variety": "Blanco Lungo Cylindrico, C. Pepo",
+    "days_to_maturity": "80 days",
+    "description": "Bush habit, a light green, elongated, zucchini type squash, unique variety produces long pale green zucchini in small spaces, appx. 10-12 seeds per request",
+    "amount_per_request": "10-12 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "SQS20",
+    "category": "Squash(Summer)",
+    "variety": "Fordhook Zucchini, C. Pepo",
+    "days_to_maturity": "57 days",
+    "description": "Bush habit, this classic green zucchini was a 1942 AAS winner, holds perfect eating quality up to 12\" in size, appx. 10 seeds per request",
+    "amount_per_request": "10 seeds per request",
+    "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "SQS21",
+    "category": "Squash(Summer)",
+    "variety": "Golden Zucchini, C. Pepo",
+    "days_to_maturity": "55 days",
+    "description": "Organic Seed, a flavorful cultivar of the classic yellow zucchini, typically regarded as not as productive or great for storage as it's green counterpart, but well loved none the less for it's attractive appearance & unique quality, appx. 8-10 seeds per request",
+    "amount_per_request": "8-10 seeds per request",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "SQS22",
+    "category": "Squash(Summer)",
+    "variety": "Italian Genovese Zucchini, C. Pepo",
+    "days_to_maturity": "50-60 days",
+    "description": "A vary light green zucchini with it's roots in old Italy, likely dating to around the late 1800's when zucchini had it's emergence into daily use, appx. 8-10 seeds per request",
+    "amount_per_request": "8-10 seeds per request",
     "special_notes": "N/A",
     "link": "https://www.freeheirloomseeds.org"
   },
@@ -4537,6 +6787,36 @@
     "description": "Burgundy & gold, with a hint of yellow highlight this beautiful sunflower. Grows up to 7 ft. with multiple heads. 10-20 seeds per request",
     "amount_per_request": "Standard",
     "special_notes": "N/A",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "VET",
+    "category": "Vetch",
+    "variety": "Common Vetch",
+    "days_to_maturity": "N/A",
+    "description": "Organic Seed, purple flowered vetch can be great to loosen the soil, add nitrogen & smother weeds, so vigorous it is considered invasive in some areas, appx. 20 seeds per request",
+    "amount_per_request": "20 seeds per request",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "WH1",
+    "category": "Wheat",
+    "variety": "Hard Red Winter Wheat",
+    "days_to_maturity": "N/A",
+    "description": "Organic seed, commonly used for wheat grass juice, appx. 1tsp or 100+ seeds per request",
+    "amount_per_request": "1tsp or 100+ seeds per request",
+    "special_notes": "Organic",
+    "link": "https://www.freeheirloomseeds.org"
+  },
+  {
+    "code": "WH4",
+    "category": "Wheat",
+    "variety": "Glenn Hard Red Spring Wheat",
+    "days_to_maturity": "N/A",
+    "description": "Organic, a high protein wheat that has excellent disease resistance, appx. 1tsp or 100+ seeds per request",
+    "amount_per_request": "1tsp or 100+ seeds per request",
+    "special_notes": "Organic",
     "link": "https://www.freeheirloomseeds.org"
   }
 ]

@@ -43,15 +43,50 @@ class FreeHeirloomSeedsOrgScraper:
 
     def parse_seed_entry(self, text):
         """Parse a single seed entry from the list format"""
-        # Pattern: #CODE-Category- Variety, (Days) Description amount info
+        # Pattern: #CODE-Category- Variety with flexible format
         
-        # Match pattern like "#AG2-Asian Greens- Black Knight Tatsoi, (50 Days)"
-        match = re.match(r'#([A-Z0-9]+)-([^-]+)-\s*([^,]+),\s*\(([^)]*)\)\s*(.*)', text.strip())
+        # Try to match basic pattern: #CODE-Category- Rest
+        basic_match = re.match(r'#([A-Z0-9]+)-([^-]+)-\s*(.*)', text.strip())
         
-        if not match:
+        if not basic_match:
             return None
         
-        code, category, variety, days, description = match.groups()
+        code, category, rest = basic_match.groups()
+        
+        # Now parse the rest which can have various formats:
+        # "Variety, (Days) Description"
+        # "Variety (Days) Description"  
+        # "Variety Description" (no days)
+        
+        variety = ""
+        days = ""
+        description = rest
+        
+        # Try to extract variety and days info
+        # Pattern 1: Variety, (Days) Description
+        detail_match = re.match(r'([^,]+),\s*\(([^)]*)\)\s*(.*)', rest)
+        if detail_match:
+            variety, days, description = detail_match.groups()
+        else:
+            # Pattern 2: Variety (Days) Description
+            detail_match = re.match(r'([^(]+)\(([^)]*)\)\s*(.*)', rest)
+            if detail_match:
+                variety, days, description = detail_match.groups()
+            else:
+                # Pattern 3: Just description (try to extract variety from first part)
+                # Take everything up to first comma or the whole rest as variety
+                if ',' in rest:
+                    variety = rest.split(',', 1)[0]
+                    description = rest.split(',', 1)[1] if len(rest.split(',', 1)) > 1 else rest
+                else:
+                    # Use first few words as variety, rest as description
+                    parts = rest.split(None, 3)  # Split on whitespace, max 4 parts
+                    if len(parts) >= 2:
+                        variety = ' '.join(parts[:2])
+                        description = ' '.join(parts[2:]) if len(parts) > 2 else rest
+                    else:
+                        variety = rest
+                        description = rest
         
         # Extract amount per request (look for patterns like "1/8th tsp", "100 seeds", etc.)
         amount_match = re.search(r'appx\.?\s*([^,\n]+(?:seeds|tsp)[^,\n]*)', description, re.IGNORECASE)
